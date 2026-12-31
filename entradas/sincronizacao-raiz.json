@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "projectId": "battle-motion",
+  "targets": {
+    "diagrams": [
+      "README.md",
+      "docs/projeto/arquitetura.md"
+    ],
+    "planning": [
+      "README.md"
+    ]
+  },
+  "contextTargets": [
+    "docs/projeto/arquitetura.md"
+  ],
+  "results": [
+    {
+      "id": "DG-01",
+      "kind": "diagrams",
+      "title": "Casos de uso",
+      "revision": "r1",
+      "approval": "approved",
+      "result": "resultado-diagramas.json"
+    },
+    {
+      "id": "DG-02",
+      "kind": "diagrams",
+      "title": "Visualização do ataque",
+      "revision": "r1",
+      "approval": "approved",
+      "order": 1,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": "resultado-atividade.json"
+    },
+    {
+      "id": "PL-01",
+      "kind": "planning",
+      "title": "Planejamento",
+      "revision": "r1",
+      "approval": "approved",
+      "result": "resultado-planejamento.json"
+    }
+  ]
+}

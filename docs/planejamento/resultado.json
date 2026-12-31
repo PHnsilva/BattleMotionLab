@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "kind": "draftus-work-result",
+  "mode": "applied",
+  "namespace": "battle-motion",
+  "plan": {
+    "path": "docs/planejamento/plano.json",
+    "sha256": "aeff05e3859ff45ea9e93fbd0f635fa3ddef605b8b444245a5c6892ee4b26501"
+  },
+  "project": "https://github.com/users/PHnsilva/projects/33",
+  "issues": {
+    "WI-01": "https://github.com/PHnsilva/BattleMotionLab/issues/1",
+    "WI-02": "https://github.com/PHnsilva/BattleMotionLab/issues/2",
+    "WI-03": "https://github.com/PHnsilva/BattleMotionLab/issues/3",
+    "WI-04": "https://github.com/PHnsilva/BattleMotionLab/issues/4",
+    "WI-05": "https://github.com/PHnsilva/BattleMotionLab/issues/5",
+    "WI-06": "https://github.com/PHnsilva/BattleMotionLab/issues/6",
+    "WI-07": "https://github.com/PHnsilva/BattleMotionLab/issues/7",
+    "WI-08": "https://github.com/PHnsilva/BattleMotionLab/issues/8",
+    "WI-09": "https://github.com/PHnsilva/BattleMotionLab/issues/9",
+    "WI-10": "https://github.com/PHnsilva/BattleMotionLab/issues/10",
+    "WI-11": "https://github.com/PHnsilva/BattleMotionLab/issues/11",
+    "WI-12": "https://github.com/PHnsilva/BattleMotionLab/issues/12"
+  },
+  "actions": 0,
+  "bindings": {
+    "WI-01": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 1,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAm9g",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/1"
+    },
+    "WI-02": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 2,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAn2g",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/2"
+    },
+    "WI-03": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 3,
+      "nodeId": "I_kwDOWpTs5M8AAAABufApFg",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/3"
+    },
+    "WI-04": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 4,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAqRQ",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/4"
+    },
+    "WI-05": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 5,
+      "nodeId": "I_kwDOWpTs5M8AAAABufArzw",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/5"
+    },
+    "WI-06": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 6,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAtZA",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/6"
+    },
+    "WI-07": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 7,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAugw",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/7"
+    },
+    "WI-08": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 8,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAvzQ",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/8"
+    },
+    "WI-09": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 9,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAw2w",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/9"
+    },
+    "WI-10": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 10,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAyCg",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/10"
+    },
+    "WI-11": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 11,
+      "nodeId": "I_kwDOWpTs5M8AAAABufAzPg",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/11"
+    },
+    "WI-12": {
+      "repo": "PHnsilva/BattleMotionLab",
+      "number": 12,
+      "nodeId": "I_kwDOWpTs5M8AAAABufA0Xw",
+      "url": "https://github.com/PHnsilva/BattleMotionLab/issues/12"
+    }
+  },
+  "pending": [],
+  "requiresReview": false
+}

@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "asOf": "2026-12-21",
+  "catalogVersion": "608663c5b125670865ffc3df0e9b4f46825c51704c770989563bfa8d7011ea36",
+  "needs": [
+    {
+      "id": "autoria",
+      "requirementIds": [
+        "RF-02"
+      ],
+      "rasIds": [],
+      "approved": null,
+      "decisions": [],
+      "candidates": [
+        {
+          "id": "blockbench",
+          "name": "Blockbench",
+          "iconKey": "blockbench",
+          "matchedTags": [
+            "animation",
+            "bedrock"
+          ],
+          "checks": [],
+          "score": 2,
+          "selected": false
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "iconKey": "blender",
+          "matchedTags": [
+            "animation"
+          ],
+          "checks": [],
+          "score": 1,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "carregamento",
+      "requirementIds": [
+        "RF-03"
+      ],
+      "rasIds": [
+        "RAS-01"
+      ],
+      "approved": null,
+      "decisions": [],
+      "candidates": [
+        {
+          "id": "fabric-loader",
+          "name": "Fabric Loader",
+          "iconKey": null,
+          "matchedTags": [
+            "minecraft",
+            "modding"
+          ],
+          "checks": [],
+          "score": 2,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "animacao",
+      "requirementIds": [
+        "RF-02",
+        "RF-03"
+      ],
+      "rasIds": [
+        "RAS-01"
+      ],
+      "approved": null,
+      "decisions": [],
+      "candidates": [
+        {
+          "id": "geckolib",
+          "name": "GeckoLib",
+          "iconKey": null,
+          "matchedTags": [
+            "minecraft",
+            "animation",
+            "modding"
+          ],
+          "checks": [],
+          "score": 3,
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "formato",
+      "requirementIds": [
+        "RF-02"
+      ],
+      "rasIds": [
+        "RAS-01"
+      ],
+      "approved": null,
+      "decisions": [],
+      "candidates": [
+        {
+          "id": "cobblemon-poser-json",
+          "name": "Cobblemon Poser JSON",
+          "iconKey": null,
+          "matchedTags": [
+            "poser",
+            "animation"
+          ],
+          "checks": [],
+          "score": 2,
+          "selected": false
+        },
+        {
+          "id": "bedrock-animation-json",
+          "name": "Bedrock Animation JSON",
+          "iconKey": null,
+          "matchedTags": [
+            "animation"
+          ],
+          "checks": [],
+          "score": 1,
+          "selected": false
+        },
+        {
+          "id": "geckolib-model-json",
+          "name": "GeckoLib Model JSON",
+          "iconKey": null,
+          "matchedTags": [
+            "animation"
+          ],
+          "checks": [],
+          "score": 1,
+          "selected": false
+        }
+      ]
+    }
+  ],
+  "limitation": "Correspondência por etiquetas e restrições explícitas. Evidências são fornecidas pelo autor e não são verificadas externamente."
+}

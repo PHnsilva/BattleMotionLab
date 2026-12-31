@@ -1,0 +1,18 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": "docs/diagramas/casos.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": "docs/diagramas/casos.png"
+    },
+    {
+      "kind": "diagram-trace",
+      "path": "docs/diagramas/casos.trace.json"
+    }
+  ],
+  "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor."
+}

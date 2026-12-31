@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "projeto/arquitetura.md",
+    "sha256": "2d626e879b2b818d17790b53d69765dd450c9c420aaf0cdf3166897df50493d5"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

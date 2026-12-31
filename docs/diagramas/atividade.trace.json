@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "revision": "r1",
+  "diagram": "activity",
+  "sources": [
+    {
+      "id": "SRC-02",
+      "reference": "docs/entrevista.md#propostas-e-perguntas",
+      "revision": "r1"
+    }
+  ],
+  "elements": [
+    {
+      "nativeId": "start",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_1",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 1
+    },
+    {
+      "nativeId": "flow_1",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_2",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 2
+    },
+    {
+      "nativeId": "flow_2",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_3",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 3
+    },
+    {
+      "nativeId": "flow_3",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "end",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "flow_4",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    }
+  ],
+  "notes": [
+    "Passos em sequência linear. Decisões e exceções exigem confirmação do autor."
+  ],
+  "passageSha256": "21ace1cc31e69d51ece3425422c97f9b4227a3385a622c93c44876724be7bee8",
+  "nativeSha256": "7ef272771ee7a6dd1df65c23e90341550ddf7a3f2a692f83b2384a3298cd58fb",
+  "documentContextSha256": "325e48a6771001a05c20b6fe6e10341e5f3b951ccd466542c5d01cacd4585a31",
+  "contextDocument": {
+    "path": "atividade.md",
+    "sha256": "8e5479ca60e2ea8c01a6d064079791cd1251a94a19eed342a8b23c4b249d3aeb"
+  }
+}

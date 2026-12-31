@@ -1,0 +1,14 @@
+{
+  "stage": "planning",
+  "outputs": [
+    {
+      "kind": "work-plan",
+      "path": "docs/planejamento/plano.json"
+    },
+    {
+      "kind": "review",
+      "path": "docs/planejamento/revisao.json"
+    }
+  ],
+  "validation": "Passagem MyTools v1 r1 validada estruturalmente; 12 itens compilados localmente. Fontes externas não verificadas semanticamente; achados na revisão. Zero escrita GitHub; aplicação exige autorização."
+}

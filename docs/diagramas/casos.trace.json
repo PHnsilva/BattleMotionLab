@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "revision": "r1",
+  "diagram": "usecase",
+  "contextReference": "docs/projeto/casos-de-uso.md",
+  "sources": [
+    {
+      "id": "SRC-02",
+      "reference": "docs/entrevista.md#propostas-e-perguntas",
+      "revision": "r1"
+    }
+  ],
+  "elements": [
+    {
+      "nativeId": "UC-01",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-02",
+      "useCaseIds": [
+        "UC-02"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-05",
+        "RNF-02"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-03",
+      "useCaseIds": [
+        "UC-03"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-04"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-04",
+      "useCaseIds": [
+        "UC-04"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-05",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-06",
+      "useCaseIds": [
+        "UC-06"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    }
+  ],
+  "notes": [
+    "Limite, atores e relações foram fornecidos pelo autor em contexto externo."
+  ],
+  "passageSha256": "21ace1cc31e69d51ece3425422c97f9b4227a3385a622c93c44876724be7bee8",
+  "nativeSha256": "abaf020cf400175859e9d5a326aaf54f77fe13cc53c504d79f078f68a57d051a",
+  "contextSha256": "c34cc29da2c524f8a3ec9cd62c063fd2b674b096a203326e135b8bc5a3c072f0",
+  "documentContextSha256": "325e48a6771001a05c20b6fe6e10341e5f3b951ccd466542c5d01cacd4585a31",
+  "contextDocument": {
+    "path": "casos.md",
+    "sha256": "95c5e4db77a3362346ec89167f612fbc6874f67caff8c32ac5935e72eef1b147"
+  }
+}

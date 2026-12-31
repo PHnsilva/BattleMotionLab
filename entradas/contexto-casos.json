@@ -1,0 +1,40 @@
+{
+  "reference": "docs/projeto/casos-de-uso.md",
+  "system": "Mod de animações de combate",
+  "actors": [
+    {
+      "id": "jogador",
+      "name": "Jogador"
+    },
+    {
+      "id": "testador",
+      "name": "Testador"
+    }
+  ],
+  "associations": [
+    {
+      "actorId": "jogador",
+      "useCaseId": "UC-01"
+    },
+    {
+      "actorId": "testador",
+      "useCaseId": "UC-02"
+    },
+    {
+      "actorId": "testador",
+      "useCaseId": "UC-03"
+    },
+    {
+      "actorId": "testador",
+      "useCaseId": "UC-04"
+    },
+    {
+      "actorId": "testador",
+      "useCaseId": "UC-05"
+    },
+    {
+      "actorId": "jogador",
+      "useCaseId": "UC-06"
+    }
+  ]
+}

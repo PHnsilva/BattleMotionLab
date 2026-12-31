@@ -1,0 +1,14 @@
+{
+  "stage": "planning",
+  "outputs": [
+    {
+      "kind": "work-plan",
+      "path": "docs/planejamento/plano.json"
+    },
+    {
+      "kind": "work-result",
+      "path": "docs/planejamento/resultado.json"
+    }
+  ],
+  "validation": "Draftus aplicou o plano battle-motion. 12 links de issues retornados; 0 pendências registradas. Conferir pendências antes de aprovar a etapa."
+}

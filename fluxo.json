@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "route": {
+    "mode": "sequence",
+    "entry": "docs",
+    "action": "create",
+    "stages": [
+      "docs",
+      "diagrams",
+      "planning"
+    ],
+    "actions": {
+      "docs": "create",
+      "diagrams": "model",
+      "planning": "organize"
+    }
+  },
+  "request": {
+    "scope": "docs/entrevista.md",
+    "documents": [
+      "Documentação do projeto",
+      "Visão do projeto",
+      "Escopo",
+      "Especificação",
+      "Requisitos funcionais",
+      "Requisitos não funcionais",
+      "RAS",
+      "Regras de negócio",
+      "Casos de uso",
+      "Arquitetura",
+      "Decisões de arquitetura",
+      "Planejamento",
+      "Itens de trabalho",
+      "Pendências"
+    ],
+    "inputFiles": [
+      "entradas/dodocx.json"
+    ]
+  },
+  "stages": [
+    {
+      "id": "docs",
+      "status": "completed",
+      "outputs": [
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/README.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/README.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/visao.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/visao.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/escopo.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/escopo.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/especificacao.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/especificacao.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/requisitos-funcionais.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/requisitos-funcionais.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/requisitos-nao-funcionais.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/requisitos-nao-funcionais.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/ras.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/ras.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/regras-de-negocio.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/regras-de-negocio.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/casos-de-uso.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/casos-de-uso.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/arquitetura.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/arquitetura.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/decisoes.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/decisoes.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/planejamento.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/planejamento.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/itens-de-trabalho.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/itens-de-trabalho.pdf"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/pendencias.md"
+        },
+        {
+          "kind": "documentation",
+          "path": "docs/projeto/pendencias.pdf"
+        },
+        {
+          "kind": "handoff",
+          "path": "docs/projeto/passagem.json"
+        }
+      ],
+      "validation": "Estrutura, IDs, referências e dependências conferidos pelo Dodocx. Conteúdo semântico não verificado.",
+      "verification": "files-checked",
+      "completedAt": "2026-12-31T17:08:48.487Z",
+      "fingerprints": {
+        "docs/projeto/README.md": "f1c8db30304b73211d2a8f919dc815257587de723257099db8e64d04820bd968",
+        "docs/projeto/README.pdf": "77f87d2c80c797b4ea0612315df21084a197748437784e5ea49fbaf221654560",
+        "docs/projeto/visao.md": "c9372a92e103a994541f2193725d063602e43c1bf9008e32ac1fc8fec3e14e0f",
+        "docs/projeto/visao.pdf": "f1ca5735b648db300df47e3f8b781a1ffd5609f74df68eb410722efc41a8d3a8",
+        "docs/projeto/escopo.md": "0376b02158a98ddd9242369f60b18ae7196e022a75d116db4a0de27f265fccd8",
+        "docs/projeto/escopo.pdf": "ecb7a6a81073c86226255de7b73ab773742224d1122a1ab0e581b1ddd81866a5",
+        "docs/projeto/especificacao.md": "9e57acede6ac1cd6afea6fc181865db11955aa924f6009084a4907ee0e0022f8",
+        "docs/projeto/especificacao.pdf": "c3c607f8738b7d7164f4e35dd5568967fb10e7161bb2c01f58225bd93e745f9c",
+        "docs/projeto/requisitos-funcionais.md": "7b6322e9277d5b181ec1fd0107a155fa69ea5eafca9f72ffb418250a31fc2ba0",
+        "docs/projeto/requisitos-funcionais.pdf": "f133995c988dfc895244c268a097ff0a49f13b42abba78493c0453565bc941ba",
+        "docs/projeto/requisitos-nao-funcionais.md": "2a1173154255f8c6658c9ad53f478dc0d94135db5f99f340ee5f1e1e96127fc0",
+        "docs/projeto/requisitos-nao-funcionais.pdf": "c22a4c4cbb5bc86fc6fb6a73dc1ea0b76c50f8a36d20918ac57f86e7a4ff47eb",
+        "docs/projeto/ras.md": "d64331ff94a70a8fea5273087a86aba0bf61fe5d7d5b8413ee30b5980e9cd9cf",
+        "docs/projeto/ras.pdf": "b700e414ff5d020a799bdf345324337a4b548165fbcd4bf438e4c09ee9182382",
+        "docs/projeto/regras-de-negocio.md": "84b82a793ec4f056005eded327b0dc9569cd54ce2832c1bfe39feb3fa2d079b6",
+        "docs/projeto/regras-de-negocio.pdf": "cba057e99e130779bb43ef603898b44426f9bc19e55cfd6384acffce29cd50d5",
+        "docs/projeto/casos-de-uso.md": "0d97e132df14a87cbc079a407fc24faa7756f8892acc9c3393ab11e7235d681d",
+        "docs/projeto/casos-de-uso.pdf": "1247168d264862665420653ed7c3f51505ac80cfeb71f0afe747b497d7ad07ad",
+        "docs/projeto/arquitetura.md": "9639c528a01fb08c9825d34b65485013c3cc7299696866c68202e74ca2c0a235",
+        "docs/projeto/arquitetura.pdf": "a6e346dfb2e887419d9b6ac4841872c07da27c01673fd10677a0df113353318a",
+        "docs/projeto/decisoes.md": "9017aaea46464ed1557e338b87db93952da4111628f846295f7cee6aaf02be91",
+        "docs/projeto/decisoes.pdf": "65bb8362a864423280d14b234e67d33bc53dd6ca09804b4ce52e02d337c9a624",
+        "docs/projeto/planejamento.md": "cc2006ea69dd32379cdbb9f67cbd539f4466042791d43053e2def06525a952e5",
+        "docs/projeto/planejamento.pdf": "649f0078fdf1939a40759b19003440b6373776a6c92b22db2f522bb12ca6a95e",
+        "docs/projeto/itens-de-trabalho.md": "3dcd7d8de717f693c4490e361971a904687daf663715fb957f9ec77369ef88df",
+        "docs/projeto/itens-de-trabalho.pdf": "7302a9d0a0dc80c680039d3e3f69e982f2f1e629b20bd6d1bd4f34e3277dcf06",
+        "docs/projeto/pendencias.md": "36144f38bff7fa2c007e12551499512ca3b4519a6acf78fa287ee8cb5cbea917",
+        "docs/projeto/pendencias.pdf": "1405ac9e2e3f5ae68c214df8d7ffbdd31b11ad0fb6e4a969880d232720c9604c",
+        "docs/projeto/passagem.json": "21ace1cc31e69d51ece3425422c97f9b4227a3385a622c93c44876724be7bee8"
+      }
+    },
+    {
+      "id": "diagrams",
+      "status": "completed",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": "docs/diagramas/casos.json"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/diagramas/casos.png"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": "docs/diagramas/casos.trace.json"
+        }
+      ],
+      "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor.",
+      "verification": "files-checked",
+      "completedAt": "2026-12-31T17:08:49.347Z",
+      "fingerprints": {
+        "docs/diagramas/casos.json": "abaf020cf400175859e9d5a326aaf54f77fe13cc53c504d79f078f68a57d051a",
+        "docs/diagramas/casos.png": "c046b8881c600b4b19598d8cba1f05bfe020d1879af374d682622a292d05ef2e",
+        "docs/diagramas/casos.trace.json": "9f4f7f1cf22f374a59c16c981162d16c9fd8e69673ae91dcc8fa98885faa35f3"
+      }
+    },
+    {
+      "id": "planning",
+      "status": "completed",
+      "outputs": [
+        {
+          "kind": "work-plan",
+          "path": "docs/planejamento/plano.json"
+        },
+        {
+          "kind": "work-result",
+          "path": "docs/planejamento/resultado.json"
+        }
+      ],
+      "validation": "Draftus aplicou o plano battle-motion. 12 links de issues retornados; 0 pendências registradas. Conferir pendências antes de aprovar a etapa.",
+      "verification": "files-checked",
+      "completedAt": "2026-12-31T17:09:09.814Z",
+      "fingerprints": {
+        "docs/planejamento/plano.json": "4f9b02b0670e98d823017d407367f51b34f5e32876b6680d82ae1a6ed81fa1b5",
+        "docs/planejamento/resultado.json": "f631a5479aa1dcacba7e856eac6de78d9bc505171db26571f0fabd9518ae3222"
+      }
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-31T17:08:47.880Z",
+      "action": "created"
+    },
+    {
+      "at": "2026-12-31T17:08:48.488Z",
+      "action": "completed",
+      "stage": "docs",
+      "verification": "files-checked"
+    },
+    {
+      "at": "2026-12-31T17:08:49.348Z",
+      "action": "completed",
+      "stage": "diagrams",
+      "verification": "files-checked"
+    },
+    {
+      "at": "2026-12-31T17:09:09.815Z",
+      "action": "completed",
+      "stage": "planning",
+      "verification": "files-checked"
+    },
+    {
+      "at": "2026-12-31T17:09:11.252Z",
+      "action": "docs-synchronized",
+      "receipt": "dodocx-sync.json",
+      "receiptSha256": "9c6bcf6d42775b804b65b5f0ae3162e90f00ceb292b4546f85f3362af24b58d0",
+      "changes": [
+        {
+          "path": "docs/projeto/README.md",
+          "beforeSha256": "205712e9ac436d63f5e8bebdf9c5c5d60bdea42ae926445139de96590a52aebe",
+          "afterSha256": "f1c8db30304b73211d2a8f919dc815257587de723257099db8e64d04820bd968"
+        },
+        {
+          "path": "docs/projeto/README.pdf",
+          "beforeSha256": "dc071fedee1d0682bcc1cf82438e7aa2d1b7078c13fcff2ad9843c3b95a40a01",
+          "afterSha256": "77f87d2c80c797b4ea0612315df21084a197748437784e5ea49fbaf221654560"
+        },
+        {
+          "path": "docs/projeto/arquitetura.md",
+          "beforeSha256": "cd36efa127183c8424176241bdd94aa31327371fc4b7bc589e8e4f89ac22f863",
+          "afterSha256": "2d626e879b2b818d17790b53d69765dd450c9c420aaf0cdf3166897df50493d5"
+        },
+        {
+          "path": "docs/projeto/arquitetura.pdf",
+          "beforeSha256": "28b539b6d150d4e2bd7b1b653371e6f463627dba9e07fcec920a15d320e12d36",
+          "afterSha256": "ebed07a4c139a67c2d83f798e85fe4c099962d1f1b96dc0c46b6b95720a572b3"
+        },
+        {
+          "path": "docs/projeto/planejamento.md",
+          "beforeSha256": "cb74698b000c14221f250eb9d413d945adbab75e90ef42027292e8677e8a7b82",
+          "afterSha256": "cc2006ea69dd32379cdbb9f67cbd539f4466042791d43053e2def06525a952e5"
+        },
+        {
+          "path": "docs/projeto/planejamento.pdf",
+          "beforeSha256": "24d21e5b5dbddf228957e33fffe57ba95bfea986046294f7e045e775a7daa499",
+          "afterSha256": "649f0078fdf1939a40759b19003440b6373776a6c92b22db2f522bb12ca6a95e"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-31T17:13:59.774Z",
+      "action": "docs-synchronized",
+      "receipt": "dodocx-sync-raiz.json",
+      "receiptSha256": "a37d536924f4f64eedf591728d30c0e1110261f49127468a774abdb717c87e6f",
+      "changes": [
+        {
+          "path": "README.md",
+          "beforeSha256": "4d8034182a877cd76ac3e3aa2e5e58e2675087a9f6e853288f8e482a7ea5b972",
+          "afterSha256": "de541d483d4b2d9d59ada8d5416e214f971c2dbf485392d16850d93ca0e503d0"
+        },
+        {
+          "path": "docs/projeto/arquitetura.md",
+          "beforeSha256": "2d626e879b2b818d17790b53d69765dd450c9c420aaf0cdf3166897df50493d5",
+          "afterSha256": "9639c528a01fb08c9825d34b65485013c3cc7299696866c68202e74ca2c0a235"
+        },
+        {
+          "path": "docs/projeto/arquitetura.pdf",
+          "beforeSha256": "ebed07a4c139a67c2d83f798e85fe4c099962d1f1b96dc0c46b6b95720a572b3",
+          "afterSha256": "a6e346dfb2e887419d9b6ac4841872c07da27c01673fd10677a0df113353318a"
+        }
+      ],
+      "additionalDocuments": [
+        "README.md"
+      ]
+    }
+  ]
+}

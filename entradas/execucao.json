@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "docs": {
+    "input": "entradas/dodocx.json",
+    "out": "docs/projeto"
+  },
+  "diagrams": {
+    "type": "usecase",
+    "context": "entradas/contexto-casos.json",
+    "documentContext": "entradas/contexto-documental.json",
+    "source": "docs/diagramas/casos.json",
+    "result": "resultado-diagramas.json"
+  },
+  "planning": {
+    "repo": "PHnsilva/BattleMotionLab",
+    "ownerType": "user",
+    "plan": "docs/planejamento/plano.json",
+    "review": "docs/planejamento/revisao.json",
+    "preview": "resultado-planejamento-previa.json",
+    "result": "docs/planejamento/resultado.json",
+    "stageResult": "resultado-planejamento.json",
+    "journal": ".local/draftus-journal.json"
+  },
+  "sync": {
+    "manifest": "entradas/sincronizacao.json",
+    "receipt": "dodocx-sync.json"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "question": "Qual problema queremos resolver?",
+      "answer": "Melhorar as animações gerais dos ataques dos personagens e das lutas no modpack Cobbleverse do Minecraft.",
+      "status": "informado"
+    },
+    {
+      "question": "Qual é o produto esperado?",
+      "answer": "Um mod compatível com o modpack. A distribuição e o nome definitivo ainda serão definidos.",
+      "status": "informado"
+    },
+    {
+      "question": "Quais personagens entram no primeiro recorte?",
+      "answer": "Ainda é preciso confirmar se são Pokémon, jogadores, treinadores ou outros personagens e quais ataques priorizar.",
+      "status": "aberto"
+    },
+    {
+      "question": "O que significa melhorar a animação?",
+      "answer": "Proposta para revisão: movimentos de ataque legíveis e transições visuais coerentes entre preparação, execução e retorno.",
+      "status": "proposta"
+    },
+    {
+      "question": "A lógica de combate deve mudar?",
+      "answer": "Proposta para revisão: manter regras, dano e duração lógica existentes; limitar a primeira versão a efeitos visuais.",
+      "status": "proposta"
+    },
+    {
+      "question": "Qual versão e carregador serão usados?",
+      "answer": "Confirmar a versão instalada do Cobbleverse, Minecraft e Cobblemon. Fabric é uma opção a verificar para a versão escolhida.",
+      "status": "aberto"
+    },
+    {
+      "question": "Que tecnologias devem ser adotadas?",
+      "answer": "Nenhuma foi escolhida. Avaliar formatos de animação do Cobblemon, Blockbench e bibliotecas compatíveis antes de decidir.",
+      "status": "aberto"
+    },
+    {
+      "question": "Como validar a experiência?",
+      "answer": "Proposta para revisão: comparar cenas controladas antes e depois, verificar transições e registrar falhas de renderização.",
+      "status": "proposta"
+    },
+    {
+      "question": "Quais restrições técnicas importam?",
+      "answer": "Proposta para revisão: preservar compatibilidade com o modpack e medir desempenho no cliente; definir limites após conhecer o ambiente.",
+      "status": "proposta"
+    },
+    {
+      "question": "O que pode ser distribuído?",
+      "answer": "Usar somente conteúdo próprio ou autorizado. Não redistribuir arquivos do modpack nem ativos de terceiros sem permissão.",
+      "status": "proposta"
+    },
+    {
+      "question": "Quais decisões seguem abertas?",
+      "answer": "Definir personagens, ataques, versão alvo, suporte multiplayer, critérios visuais, orçamento e forma de distribuição.",
+      "status": "aberto"
+    }
+  ]
+}
