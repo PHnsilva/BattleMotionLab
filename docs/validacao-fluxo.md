@@ -17,6 +17,7 @@ A sequência local Dodocx, Nodiagramn e Draftus foi executada com as CLIs reais.
 - O Dodocx revisou um documento em arquivo separado e converteu uma cópia para PDF. O hash do original permaneceu igual.
 - O Nodiagramn consultou, alterou, reverteu e recusou uma alteração com revisão antiga em uma cópia do modelo.
 - O Draftus aplicou apenas uma nova view ao Project existente. As 12 issues conservaram títulos, descrições, estados e rótulos. O [pedido de reconciliação](../entradas/reconciliacao.json) identifica o alvo.
+- A prévia da reconciliação repetida retornou zero ações. Um checkout limpo também passou pela verificação e pela retomada local do fluxo.
 - O MyTools recusou um hash de aprovação incorreto e retomou a sequência sem duplicar o planejamento.
 
 ## Correções e limites
