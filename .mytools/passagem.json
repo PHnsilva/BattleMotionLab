@@ -1,0 +1,673 @@
+{
+  "version": 1,
+  "project": {
+    "name": "BattleMotionLab",
+    "id": "battle-motion"
+  },
+  "revision": "r1",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "reference": "Escopo informado por Pedro nesta conversa",
+      "revision": "r1"
+    },
+    {
+      "id": "SRC-02",
+      "reference": "Propostas de refinamento da entrevista, sujeitas a revisão",
+      "revision": "r1"
+    },
+    {
+      "id": "SRC-03",
+      "reference": "https://wiki.cobblemon.com/index.php?title=Tutorials/Animation_Replacement"
+    },
+    {
+      "id": "SRC-04",
+      "reference": "https://blockbench.net/"
+    },
+    {
+      "id": "SRC-05",
+      "reference": "https://modrinth.com/modpack/cobbleverse"
+    },
+    {
+      "id": "SRC-06",
+      "reference": "https://www.blockbench.net/"
+    },
+    {
+      "id": "SRC-07",
+      "reference": "https://www.blender.org/"
+    },
+    {
+      "id": "SRC-08",
+      "reference": "https://github.com/FabricMC/fabric-loader"
+    },
+    {
+      "id": "SRC-09",
+      "reference": "https://github.com/bernie-g/geckolib"
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-05",
+      "question": "Quais ataques e cenas entram na primeira entrega?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-06",
+      "question": "Qual limite de desempenho será aceito e em qual ambiente?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-07",
+      "question": "Haverá suporte a multiplayer e como será distribuído o mod?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "RF-01",
+      "category": "RF",
+      "statement": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar.",
+      "stimulus": "Selecionar ataque no recorte aprovado",
+      "response": "Exibir a animação correspondente",
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível."
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RF-02",
+      "category": "RF",
+      "statement": "Representar a preparação, a execução e o retorno de um ataque.",
+      "stimulus": "Iniciar a execução visual de um ataque",
+      "response": "Apresentar preparação, execução e retorno",
+      "acceptance": [
+        "As três fases ficam distinguíveis na animação de referência."
+      ],
+      "dependsOn": [
+        "RF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RF-03",
+      "category": "RF",
+      "statement": "Integrar animações ao estado de combate suportado.",
+      "stimulus": "Receber o evento de combate suportado",
+      "response": "Iniciar e encerrar a animação no evento correspondente",
+      "acceptance": [
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado."
+      ],
+      "dependsOn": [
+        "RF-02"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RF-04",
+      "category": "RF",
+      "statement": "Permitir verificar diferentes ataques no cenário de teste.",
+      "stimulus": "Executar cenas de referência",
+      "response": "Permitir comparar os resultados por ataque",
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível."
+      ],
+      "dependsOn": [
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RF-05",
+      "category": "RF",
+      "statement": "Preservar o comportamento visual fora do ataque.",
+      "stimulus": "Concluir ou interromper o ataque",
+      "response": "Restaurar o estado visual esperado",
+      "acceptance": [
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "dependsOn": [
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RF-06",
+      "category": "RF",
+      "statement": "Disponibilizar instruções para instalar e verificar o mod na versão alvo.",
+      "stimulus": "Preparar uma instância de teste",
+      "response": "Orientar a instalação com versões verificadas",
+      "acceptance": [
+        "As instruções identificam versões e dependências efetivamente verificadas."
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RNF-01",
+      "category": "RNF",
+      "statement": "Avaliar o impacto das animações no desempenho do cliente.",
+      "acceptance": [
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável."
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RNF-02",
+      "category": "RNF",
+      "statement": "Evitar falhas visuais nas transições do recorte escolhido.",
+      "acceptance": [
+        "Registrar evidências de transições e falhas observadas."
+      ],
+      "dependsOn": [
+        "RF-02"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RAS-01",
+      "category": "RAS",
+      "architecturallySignificant": true,
+      "statement": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "RG-01",
+      "kind": "rule",
+      "category": "RG",
+      "statement": "Preservar regras de combate existentes enquanto a proposta visual for adotada.",
+      "acceptance": [
+        "Conferir que o teste não altera dano nem regras de combate."
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "useCases": [
+    {
+      "id": "UC-01",
+      "name": "Visualizar ataque",
+      "actor": "Jogador",
+      "trigger": "Acionar um ataque no jogo",
+      "preconditions": [
+        "Instância de teste compatível e personagem selecionado"
+      ],
+      "steps": [
+        "Selecionar cenário e personagem aprovados",
+        "Acionar ataque",
+        "Observar preparação, execução e retorno"
+      ],
+      "alternatives": [
+        "Se não houver animação para o ataque, manter o comportamento original e registrar a limitação."
+      ],
+      "outcome": "O jogador observa o ataque e o retorno ao estado visual esperado.",
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "UC-02",
+      "name": "Verificar transição",
+      "actor": "Testador",
+      "trigger": "Encerrar ou interromper um ataque",
+      "preconditions": [
+        "Ataque de referência em execução"
+      ],
+      "steps": [
+        "Executar ataque",
+        "Observar retorno ao estado anterior",
+        "Registrar evidência"
+      ],
+      "alternatives": [
+        "Se houver transição incorreta, registrar a cena e a versão."
+      ],
+      "outcome": "Evidência da transição visual registrada.",
+      "requirementIds": [
+        "RF-05",
+        "RNF-02"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "UC-03",
+      "name": "Comparar ataques",
+      "actor": "Testador",
+      "trigger": "Comparar o cenário de referência",
+      "preconditions": [
+        "Cenas e versões registradas"
+      ],
+      "steps": [
+        "Selecionar ataques de referência",
+        "Executar cada cena",
+        "Registrar diferenças"
+      ],
+      "alternatives": [
+        "Se as condições divergirem, repetir a comparação em condições equivalentes."
+      ],
+      "outcome": "Diferenças visuais documentadas.",
+      "requirementIds": [
+        "RF-04"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "UC-04",
+      "name": "Verificar compatibilidade",
+      "actor": "Testador",
+      "trigger": "Carregar o mod na instância de teste",
+      "preconditions": [
+        "Versões alvo e dependências confirmadas"
+      ],
+      "steps": [
+        "Preparar instância com versões aprovadas",
+        "Carregar o mod",
+        "Executar cenário e registrar falhas"
+      ],
+      "alternatives": [
+        "Se a instância falhar, registrar o erro e interromper o teste."
+      ],
+      "outcome": "Compatibilidade da combinação registrada.",
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "UC-05",
+      "name": "Medir desempenho",
+      "actor": "Testador",
+      "trigger": "Executar a medição controlada",
+      "preconditions": [
+        "Cenário e ambiente registrados"
+      ],
+      "steps": [
+        "Preparar cenário controlado",
+        "Medir sem e com a alteração",
+        "Registrar condições e resultados"
+      ],
+      "alternatives": [
+        "Se a medição não for comparável, registrar a limitação."
+      ],
+      "outcome": "Medições com e sem mod disponíveis para revisão.",
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "UC-06",
+      "name": "Instalar para teste",
+      "actor": "Jogador",
+      "trigger": "Preparar o ambiente de teste",
+      "preconditions": [
+        "Versões e origem dos arquivos conferidas"
+      ],
+      "steps": [
+        "Consultar versões verificadas",
+        "Instalar dependências aprovadas",
+        "Abrir a instância de teste"
+      ],
+      "alternatives": [
+        "Se houver incompatibilidade, não prosseguir com a instalação."
+      ],
+      "outcome": "Instância de teste preparada ou impedimento registrado.",
+      "requirementIds": [
+        "RF-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "architecture": [
+    {
+      "id": "ADR-01",
+      "kind": "decision",
+      "statement": "Avaliar recursos de animação do Cobblemon e um mod de integração antes de escolher o mecanismo.",
+      "status": "proposed",
+      "rationale": "A escolha depende da versão e dos eventos disponíveis.",
+      "constraints": [
+        "Versões, eventos de integração, licença e custos de dependências ainda precisam ser verificados.",
+        "Não redistribuir ativos do jogo ou do modpack sem autorização."
+      ],
+      "requirementIds": [
+        "RAS-01",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02",
+        "SRC-03"
+      ]
+    },
+    {
+      "id": "AR-01",
+      "kind": "architecture",
+      "statement": "Separar a definição das animações da integração com os estados de combate.",
+      "status": "proposed",
+      "rationale": "A separação proposta facilita verificar os eventos de combate e as transições visuais. Consulte os [diagramas do projeto](diagramas/diagramas.md).",
+      "patterns": [
+        "Separação proposta entre animação e integração; decisão ainda não aprovada."
+      ],
+      "components": [
+        "Definição de animações",
+        "Integração com eventos de combate",
+        "Cenários de validação"
+      ],
+      "technologies": [
+        "Blockbench — criação de animações; verificar exportação e plugins. https://www.blockbench.net/",
+        "Blender — alternativa de criação; verificar o formato de exportação. https://www.blender.org/",
+        "Fabric Loader — carregador candidato, condicionado à versão alvo. https://github.com/FabricMC/fabric-loader",
+        "GeckoLib — biblioteca candidata; confirmar se a integração exige seu uso. https://github.com/bernie-g/geckolib",
+        "Cobblemon Poser — investigar o contrato da versão alvo. https://wiki.cobblemon.com/index.php?title=Tutorials/Animation_Replacement"
+      ],
+      "requirementIds": [
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "workItems": [
+    {
+      "id": "WI-01",
+      "title": "Confirmar versão alvo e recorte de personagens",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "dependsOn": [],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-02",
+      "title": "Definir cenas e ataques de referência",
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível."
+      ],
+      "requirementIds": [
+        "RF-01",
+        "RF-04"
+      ],
+      "dependsOn": [
+        "WI-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-03",
+      "title": "Investigar formatos e pontos de integração",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida.",
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado."
+      ],
+      "requirementIds": [
+        "RAS-01",
+        "RF-03"
+      ],
+      "dependsOn": [
+        "WI-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-04",
+      "title": "Revisar opções de tecnologia com o responsável",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "dependsOn": [
+        "WI-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-05",
+      "title": "Preparar animação de referência",
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "As três fases ficam distinguíveis na animação de referência."
+      ],
+      "requirementIds": [
+        "RF-01",
+        "RF-02"
+      ],
+      "dependsOn": [
+        "WI-02",
+        "WI-04"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-06",
+      "title": "Integrar estados visuais do ataque",
+      "acceptance": [
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "requirementIds": [
+        "RF-03",
+        "RF-05"
+      ],
+      "dependsOn": [
+        "WI-05"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-07",
+      "title": "Verificar transições visuais",
+      "acceptance": [
+        "Registrar evidências de transições e falhas observadas.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "requirementIds": [
+        "RNF-02",
+        "RF-05"
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-08",
+      "title": "Comparar cenários de ataque",
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Conferir que o teste não altera dano nem regras de combate."
+      ],
+      "requirementIds": [
+        "RF-04",
+        "RG-01"
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-09",
+      "title": "Avaliar compatibilidade no modpack",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-10",
+      "title": "Medir desempenho do cenário",
+      "acceptance": [
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável."
+      ],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-11",
+      "title": "Documentar instalação e teste",
+      "acceptance": [
+        "As instruções identificam versões e dependências efetivamente verificadas."
+      ],
+      "requirementIds": [
+        "RF-06"
+      ],
+      "dependsOn": [
+        "WI-09"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "WI-12",
+      "title": "Revisar evidências e limites da versão",
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável.",
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "requirementIds": [
+        "RF-04",
+        "RNF-01",
+        "RAS-01"
+      ],
+      "dependsOn": [
+        "WI-07",
+        "WI-08",
+        "WI-10",
+        "WI-11"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "uiFlows": [
+    {
+      "id": "UI-01",
+      "name": "Interação visual durante um ataque",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "steps": [
+        "O jogador aciona um ataque no cenário de referência.",
+        "A apresentação visual mostra a preparação e a execução propostas.",
+        "O personagem retorna ao estado visual esperado."
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ]
+}

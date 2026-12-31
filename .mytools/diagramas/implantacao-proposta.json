@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "title": "BattleMotionLab · implantação proposta",
+  "environment": "Instância de teste proposta",
+  "summary": "Separação de animações e integração com estados de combate em avaliação. Versões e tecnologia de integração permanecem pendentes.",
+  "nodes": [
+    {
+      "description": "Ambiente para verificar a combinação de versões escolhida.",
+      "id": "testInstance",
+      "name": "Instância de teste do jogo",
+      "status": "proposto"
+    }
+  ],
+  "instances": [
+    {
+      "name": "Mod de animações",
+      "kind": "system",
+      "responsibility": "Apresenta as fases do ataque e integra a animação aos estados de combate.",
+      "status": "proposto",
+      "details": "Definição de animações e integração com eventos são responsabilidades propostas. A implementação depende da versão alvo.",
+      "parent": "testInstance",
+      "id": "mod"
+    }
+  ],
+  "externals": [
+    {
+      "responsibility": "Fornece o ambiente de jogo e os estados de combate a integrar.",
+      "id": "game",
+      "name": "Minecraft / Cobbleverse",
+      "status": "proposto"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "game",
+      "label": "Estados de combate suportados",
+      "to": "mod",
+      "status": "proposto"
+    }
+  ]
+}

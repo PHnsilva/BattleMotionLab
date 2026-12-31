@@ -1,0 +1,14 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": ".mytools/diagramas/validacao-uc-04.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": "docs/diagramas/validacao-uc-04.png"
+    }
+  ],
+  "validation": "Modelo local validado com Nodiagramn --check. Sem rastreio contextual nativo."
+}

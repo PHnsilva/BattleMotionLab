@@ -1,0 +1,14 @@
+{
+  "stage": "planning",
+  "outputs": [
+    {
+      "kind": "work-plan",
+      "path": ".mytools/draftus/plano-projecao.json"
+    },
+    {
+      "kind": "work-result",
+      "path": ".mytools/draftus/resultado-issues.json"
+    }
+  ],
+  "validation": "Projeções locais do plano e do mapa de issues do Draftus para sincronização documental."
+}

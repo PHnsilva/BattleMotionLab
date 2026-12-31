@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "UC-04 · Verificar compatibilidade",
+  "summary": "Validação proposta na instância de teste. Versões alvo e dependências precisam de confirmação.",
+  "nodes": [
+    {
+      "type": "initial",
+      "id": "start"
+    },
+    {
+      "id": "prepare",
+      "name": "Preparar instância com versões aprovadas",
+      "type": "action",
+      "icon": "action"
+    },
+    {
+      "id": "load",
+      "name": "Carregar o mod",
+      "type": "action",
+      "icon": "action"
+    },
+    {
+      "id": "decision",
+      "name": "A instância carregou?",
+      "type": "decision"
+    },
+    {
+      "id": "test",
+      "name": "Executar cenário e registrar falhas",
+      "type": "action",
+      "icon": "review"
+    },
+    {
+      "id": "error",
+      "name": "Registrar erro da instância",
+      "type": "action",
+      "icon": "audit"
+    },
+    {
+      "id": "stop",
+      "name": "Interromper o teste",
+      "type": "action",
+      "icon": "action"
+    },
+    {
+      "type": "final",
+      "id": "endTest"
+    },
+    {
+      "type": "final",
+      "id": "endFailure"
+    }
+  ],
+  "flows": [
+    {
+      "to": "prepare",
+      "from": "start"
+    },
+    {
+      "to": "load",
+      "from": "prepare"
+    },
+    {
+      "to": "decision",
+      "from": "load"
+    },
+    {
+      "from": "decision",
+      "to": "test",
+      "guard": "Sim"
+    },
+    {
+      "from": "decision",
+      "to": "error",
+      "guard": "Não"
+    },
+    {
+      "to": "endTest",
+      "from": "test"
+    },
+    {
+      "to": "stop",
+      "from": "error"
+    },
+    {
+      "to": "endFailure",
+      "from": "stop"
+    }
+  ]
+}
