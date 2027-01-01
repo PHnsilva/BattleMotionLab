@@ -1,0 +1,18 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": ".mytools/nodiagramn/comparar-ataques.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": ".mytools/nodiagramn/comparar-ataques.png"
+    },
+    {
+      "kind": "diagram-trace",
+      "path": ".mytools/nodiagramn/comparar-ataques.trace.json"
+    }
+  ],
+  "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor."
+}

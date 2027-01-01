@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "kind": "draftus-handoff-review",
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "revision": "r2",
+  "source": {
+    "reference": "passagem.json",
+    "digest": "f77fe5e779570f4d433b2bd3a7ffe11412804dc99c032228fdfbee6e59f9532d"
+  },
+  "mapping": [
+    {
+      "id": "WI-01",
+      "key": "WI-01",
+      "requirementIds": [
+        "RAS-01"
+      ]
+    },
+    {
+      "id": "WI-02",
+      "key": "WI-02",
+      "requirementIds": [
+        "RF-01",
+        "RF-04"
+      ]
+    },
+    {
+      "id": "WI-03",
+      "key": "WI-03",
+      "requirementIds": [
+        "RAS-01",
+        "RF-03"
+      ]
+    },
+    {
+      "id": "WI-04",
+      "key": "WI-04",
+      "requirementIds": [
+        "RAS-01"
+      ]
+    },
+    {
+      "id": "WI-05",
+      "key": "WI-05",
+      "requirementIds": [
+        "RF-01",
+        "RF-02"
+      ]
+    },
+    {
+      "id": "WI-06",
+      "key": "WI-06",
+      "requirementIds": [
+        "RF-03",
+        "RF-05"
+      ]
+    },
+    {
+      "id": "WI-07",
+      "key": "WI-07",
+      "requirementIds": [
+        "RNF-02",
+        "RF-05"
+      ]
+    },
+    {
+      "id": "WI-08",
+      "key": "WI-08",
+      "requirementIds": [
+        "RF-04",
+        "RG-01"
+      ]
+    },
+    {
+      "id": "WI-09",
+      "key": "WI-09",
+      "requirementIds": [
+        "RAS-01"
+      ]
+    },
+    {
+      "id": "WI-10",
+      "key": "WI-10",
+      "requirementIds": [
+        "RNF-01"
+      ]
+    },
+    {
+      "id": "WI-11",
+      "key": "WI-11",
+      "requirementIds": [
+        "RF-06"
+      ]
+    },
+    {
+      "id": "WI-12",
+      "key": "WI-12",
+      "requirementIds": [
+        "RF-04",
+        "RNF-01",
+        "RAS-01"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-01",
+      "reference": "Escopo informado por Pedro nesta conversa",
+      "revision": "r1"
+    },
+    {
+      "id": "SRC-02",
+      "reference": "Propostas de refinamento da entrevista, sujeitas a revisão",
+      "revision": "r1"
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-05",
+      "question": "Quais ataques e cenas entram na primeira entrega?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-06",
+      "question": "Qual limite de desempenho será aceito e em qual ambiente?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "id": "Q-07",
+      "question": "Haverá suporte a multiplayer e como será distribuído o mod?",
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "Q-01",
+      "severity": "warning",
+      "location": "openQuestions/Q-01",
+      "evidence": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-02",
+      "severity": "warning",
+      "location": "openQuestions/Q-02",
+      "evidence": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-03",
+      "severity": "warning",
+      "location": "openQuestions/Q-03",
+      "evidence": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-04",
+      "severity": "warning",
+      "location": "openQuestions/Q-04",
+      "evidence": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-05",
+      "severity": "warning",
+      "location": "openQuestions/Q-05",
+      "evidence": "Quais ataques e cenas entram na primeira entrega?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-06",
+      "severity": "warning",
+      "location": "openQuestions/Q-06",
+      "evidence": "Qual limite de desempenho será aceito e em qual ambiente?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "Q-07",
+      "severity": "warning",
+      "location": "openQuestions/Q-07",
+      "evidence": "Haverá suporte a multiplayer e como será distribuído o mod?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "impact": "Decisão de origem pendente.",
+      "suggestion": "Resolver com o responsável sem inventar resposta."
+    },
+    {
+      "id": "DEP-WI-02-RF-03",
+      "severity": "warning",
+      "location": "workItems/WI-02",
+      "evidence": "RF-04 depende de RF-03; candidatos: WI-03, WI-06.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-03-RF-02",
+      "severity": "warning",
+      "location": "workItems/WI-03",
+      "evidence": "RF-03 depende de RF-02; candidatos: WI-05; a relação fecharia um ciclo no plano.",
+      "impact": "Inferência conflitante com as dependências do plano; relação não adicionada.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-05-RF-01",
+      "severity": "warning",
+      "location": "workItems/WI-05",
+      "evidence": "RF-02 depende de RF-01; candidatos: WI-02, WI-05.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-06-RF-03",
+      "severity": "warning",
+      "location": "workItems/WI-06",
+      "evidence": "RF-05 depende de RF-03; candidatos: WI-03, WI-06.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-07-RF-03",
+      "severity": "warning",
+      "location": "workItems/WI-07",
+      "evidence": "RF-05 depende de RF-03; candidatos: WI-03, WI-06.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-08-RF-03",
+      "severity": "warning",
+      "location": "workItems/WI-08",
+      "evidence": "RF-04 depende de RF-03; candidatos: WI-03, WI-06.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "DEP-WI-12-RF-03",
+      "severity": "warning",
+      "location": "workItems/WI-12",
+      "evidence": "RF-04 depende de RF-03; candidatos: WI-03, WI-06.",
+      "impact": "Dependência de requisito sem associação unívoca a item.",
+      "suggestion": "Revisar a relação e definir explicitamente a dependência entre itens, se necessária."
+    },
+    {
+      "id": "PLANNING-DEFAULTS",
+      "severity": "info",
+      "location": "config",
+      "evidence": "Perfil kanban; prioridade e tamanho somente quando fornecidos no planejamento.",
+      "impact": "Itens sem estimativa permanecem sem valor atribuído.",
+      "suggestion": "Revisar perfil, marcos e metadados fornecidos antes da aplicação."
+    }
+  ],
+  "requiresApproval": true,
+  "githubWrites": 0,
+  "validation": {
+    "issues": 12,
+    "dependencies": 16,
+    "profile": "kanban",
+    "views": [
+      "Kanban",
+      "Backlog"
+    ],
+    "milestones": 4,
+    "limitations": [
+      "Não valida semanticamente fontes ou documentos.",
+      "Não extrai requisitos de prosa.",
+      "Não escreve no GitHub.",
+      "Issues existentes exigem number, preserveContent e adoção explícita; títulos não estabelecem identidade.",
+      "Views e workflows dependem das capacidades da API; agrupamentos não garantem sincronização de status.",
+      "Arquitetura e jornadas não são convertidas automaticamente em novas tarefas."
+    ]
+  }
+}

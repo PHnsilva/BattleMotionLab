@@ -1,0 +1,695 @@
+{
+  "version": 1,
+  "records": {
+    "2d4f73d85fcd9ee94a143d6e40d0d848a148844d8bfba7017daadb48ec8b4b9c": {
+      "id": "DG-b2a08d077545a099",
+      "kind": "diagrams",
+      "title": "Casos de uso",
+      "revision": "r2",
+      "order": 0,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/casos-de-uso-resultado.json",
+      "resultSha256": "eafecf0f0a34d8a43bcedad527687a5aeec08e1f3278d1216b010208bc6b5652",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/casos-de-uso.json",
+          "sha256": "47d909c3f39162aef7f9aa024e9f214e020aadad892ec85ee401c3d3623e5a55"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/casos-de-uso.png",
+          "sha256": "d76ad26aa7745f714c8ca812eba27798663944d7be43a957f67cd2e563a5bec2"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/casos-de-uso.trace.json",
+          "sha256": "c79ba3a60bfe82f26f2f4916e5b8971ab1e1a32f696a83f1328fbfb66774b7b9"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "usecase",
+        "references": [
+          {
+            "id": "UC-01",
+            "label": "Visualizar ataque"
+          },
+          {
+            "id": "UC-02",
+            "label": "Verificar transição"
+          },
+          {
+            "id": "UC-03",
+            "label": "Comparar ataques"
+          },
+          {
+            "id": "UC-04",
+            "label": "Verificar compatibilidade"
+          },
+          {
+            "id": "UC-05",
+            "label": "Medir desempenho"
+          },
+          {
+            "id": "UC-06",
+            "label": "Instalar para teste"
+          },
+          {
+            "id": "RF-01",
+            "label": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar."
+          },
+          {
+            "id": "RF-02",
+            "label": "Representar a preparação, a execução e o retorno de um ataque."
+          },
+          {
+            "id": "RF-03",
+            "label": "Integrar animações ao estado de combate suportado."
+          },
+          {
+            "id": "RF-05",
+            "label": "Preservar o comportamento visual fora do ataque."
+          },
+          {
+            "id": "RNF-02",
+            "label": "Evitar falhas visuais nas transições do recorte escolhido."
+          },
+          {
+            "id": "RF-04",
+            "label": "Permitir verificar diferentes ataques no cenário de teste."
+          },
+          {
+            "id": "RAS-01",
+            "label": "Manter compatibilidade com a combinação de versões aprovada do modpack."
+          },
+          {
+            "id": "RNF-01",
+            "label": "Avaliar o impacto das animações no desempenho do cliente."
+          },
+          {
+            "id": "RF-06",
+            "label": "Disponibilizar instruções para instalar e verificar o mod na versão alvo."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "6c0748d5bcd25af890d20ed7ea1f817ceb755f21d4cb07b80e64f7e47662f647": {
+      "id": "DG-f651616d85978f10",
+      "kind": "diagrams",
+      "title": "Comparar ataques",
+      "revision": "r2",
+      "order": 1,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/comparar-ataques-resultado.json",
+      "resultSha256": "0c8e7a29fdde76800168ed28adf676b136521bf512fa8b83d5f4a99cbbc14fed",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/comparar-ataques.json",
+          "sha256": "bbc1d4a3dd53473813cded78ecd78e25666222d15e06ffbea480991341634179"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/comparar-ataques.png",
+          "sha256": "715fefca2de33a433bc61a34a4a5139652cf0d435b985784665fd888842d8355"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/comparar-ataques.trace.json",
+          "sha256": "4f53922b812ee54740fd312f0b4c1eadd91f9173d72441d8718a52f5a66098c7"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-03",
+            "label": "Comparar ataques"
+          },
+          {
+            "id": "RF-04",
+            "label": "Permitir verificar diferentes ataques no cenário de teste."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "f2542aae28ec437cc2444918f1c318362bad351130af51303a3e6e2b91071485": {
+      "id": "DG-6df622e59070d943",
+      "kind": "diagrams",
+      "title": "Instalar para teste",
+      "revision": "r2",
+      "order": 2,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/instalar-para-teste-resultado.json",
+      "resultSha256": "8c7e0b35ab17638f2d9c8503196223e00ae5ae14be08cd97c86230c7461a02c2",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/instalar-para-teste.json",
+          "sha256": "df965e3c59d054ab7e9538359be276c7b61a6b1c30702e79c686bcda1c264dc6"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/instalar-para-teste.png",
+          "sha256": "41a7cea434a5d91ad7fd119a1642eddf8b9c428f97cf50385104933532b52dbb"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/instalar-para-teste.trace.json",
+          "sha256": "a9a635fb8b2cb9fb02d190585c631d858932277e688e0c63d873edf22c40791c"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-06",
+            "label": "Instalar para teste"
+          },
+          {
+            "id": "RF-06",
+            "label": "Disponibilizar instruções para instalar e verificar o mod na versão alvo."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "d92234321ddc61421f49e48e8c9ac8e59d7edb2cac5a50ad3c4f5a916975a6d5": {
+      "id": "DG-f971c8aa0897499c",
+      "kind": "diagrams",
+      "title": "Medir desempenho",
+      "revision": "r2",
+      "order": 3,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/medir-desempenho-resultado.json",
+      "resultSha256": "d5e5547bb325c9e80c15e180a2e429fa374d976df5e5d874b85d942b458a8c45",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/medir-desempenho.json",
+          "sha256": "67aee6033a41d967825c8ebe4d0a6f17608d60e3da86cb38821d047b50b0528a"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/medir-desempenho.png",
+          "sha256": "bb76f6fa26b85668089670901a9d7834fa70338bbc06df99b4c55d7f1dfb9d20"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/medir-desempenho.trace.json",
+          "sha256": "1283944f6270b216e342ec6cace8b90ad0336d763a895fd533ebec8462cbb3ca"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-05",
+            "label": "Medir desempenho"
+          },
+          {
+            "id": "RNF-01",
+            "label": "Avaliar o impacto das animações no desempenho do cliente."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "2e868baf4c46db73fafc869b18fd4b5b019e401b28bf6b1f5c8ef37bc9985881": {
+      "id": "DG-9e92609f1d4e55ec",
+      "kind": "diagrams",
+      "title": "Verificar compatibilidade",
+      "revision": "r2",
+      "order": 4,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/verificar-compatibilidade-resultado.json",
+      "resultSha256": "e9550934a608e989c52443b97a4b2671519a40f535a1f6766f578d4c79ae648b",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/verificar-compatibilidade.json",
+          "sha256": "0106ab3eabf413b285ac98dc4897b03645cd43f9a726a78a89c66f3cf059e11a"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/verificar-compatibilidade.png",
+          "sha256": "5665c4396185b97d3c807689bb857c2b20a7883d098747d42dfbb60e44aa3350"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/verificar-compatibilidade.trace.json",
+          "sha256": "781422cad52f95e4eec3acca2c472194bb71b367b3b6564aecd99d947de32e93"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-04",
+            "label": "Verificar compatibilidade"
+          },
+          {
+            "id": "RAS-01",
+            "label": "Manter compatibilidade com a combinação de versões aprovada do modpack."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "798ca1faabc7ba64947fa129fb8c29b830f25be9bd6e90b723178b0bba051564": {
+      "id": "DG-114ec1c48afb5d63",
+      "kind": "diagrams",
+      "title": "Verificar transição",
+      "revision": "r2",
+      "order": 5,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/verificar-transicao-resultado.json",
+      "resultSha256": "74e48f8b2db4aaf8b6e6a68117d7efb7b8e7ca01844c53c38295550b2acda254",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/verificar-transicao.json",
+          "sha256": "775c0381a4fa333b75f3d636546ad6b0408a9e6c301198ba2426925b5ba721f8"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/verificar-transicao.png",
+          "sha256": "f3207209ae9efd9ff76503f366750972a9199b503bb822c90a964581de86e21e"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/verificar-transicao.trace.json",
+          "sha256": "01bb8bf958a0cade627b7601f383e2f740934d9f4da5c660c6ae67e1df91b590"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-02",
+            "label": "Verificar transição"
+          },
+          {
+            "id": "RF-05",
+            "label": "Preservar o comportamento visual fora do ataque."
+          },
+          {
+            "id": "RNF-02",
+            "label": "Evitar falhas visuais nas transições do recorte escolhido."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "4f0da2efa5c6a559fc4f0c02d7f7f7017ac147332acd097b17bb30eceb675a14": {
+      "id": "DG-9366933dab35a59d",
+      "kind": "diagrams",
+      "title": "Visualizar ataque",
+      "revision": "r2",
+      "order": 6,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/nodiagramn/visualizar-ataque-resultado.json",
+      "resultSha256": "8a8c25a86b64979aef1b4963ee9b25904d080960ea01d03af42c23ac55108315",
+      "outputs": [
+        {
+          "kind": "diagram-source",
+          "path": ".mytools/nodiagramn/visualizar-ataque.json",
+          "sha256": "7ef272771ee7a6dd1df65c23e90341550ddf7a3f2a692f83b2384a3298cd58fb"
+        },
+        {
+          "kind": "diagram-image",
+          "path": "docs/arquitetura/diagramas/visualizar-ataque.png",
+          "sha256": "8d4e058578b7902823a5f3072e2128e28c3935d1e712c1b95fc02349b568541f"
+        },
+        {
+          "kind": "diagram-trace",
+          "path": ".mytools/nodiagramn/visualizar-ataque.trace.json",
+          "sha256": "eafa78ceaffe96dcc4faabb6f76c661bfd08f196fdc29eeb5d70865eac84619e"
+        }
+      ],
+      "details": [],
+      "diagramSummary": {
+        "type": "activity",
+        "references": [
+          {
+            "id": "UC-01",
+            "label": "Visualizar ataque"
+          },
+          {
+            "id": "RF-01",
+            "label": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar."
+          },
+          {
+            "id": "RF-02",
+            "label": "Representar a preparação, a execução e o retorno de um ataque."
+          },
+          {
+            "id": "RF-03",
+            "label": "Integrar animações ao estado de combate suportado."
+          }
+        ],
+        "questions": [
+          {
+            "id": "Q-01",
+            "label": "Quais personagens entram no primeiro recorte?"
+          },
+          {
+            "id": "Q-02",
+            "label": "Qual versão e carregador serão usados?"
+          },
+          {
+            "id": "Q-03",
+            "label": "Que tecnologias devem ser adotadas?"
+          },
+          {
+            "id": "Q-04",
+            "label": "Quais decisões seguem abertas?"
+          },
+          {
+            "id": "Q-05",
+            "label": "Quais ataques e cenas entram na primeira entrega?"
+          },
+          {
+            "id": "Q-06",
+            "label": "Qual limite de desempenho será aceito e em qual ambiente?"
+          },
+          {
+            "id": "Q-07",
+            "label": "Haverá suporte a multiplayer e como será distribuído o mod?"
+          }
+        ]
+      },
+      "diagramIndex": "docs/arquitetura/diagramas/diagramas.md"
+    },
+    "c51e66f0dbb9258151347fbef775498cfd539fbf0345da3e47b9eaab73dc6a80": {
+      "id": "PL-961523c12c1dc8bb",
+      "kind": "planning",
+      "title": "Plano de entregas",
+      "revision": "r2",
+      "order": 7,
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "result": ".mytools/draftus/resultado.json",
+      "resultSha256": "d2cdadf69cbadfc81724009ee2f92636cd90c3f7fd8f771dd456a7fb52ba4c3c",
+      "outputs": [
+        {
+          "kind": "work-plan",
+          "path": ".mytools/draftus/plano.json.work-plan.json",
+          "sha256": "21a4b028590612148951ec12d43bd10dd8b17bcf679a0ef60dc02f7bead14c0e"
+        }
+      ],
+      "details": [
+        {
+          "id": "WI-01",
+          "title": "Confirmar versão alvo e recorte de personagens",
+          "references": []
+        },
+        {
+          "id": "WI-02",
+          "title": "Definir cenas e ataques de referência",
+          "references": [
+            "WI-01"
+          ]
+        },
+        {
+          "id": "WI-03",
+          "title": "Investigar formatos e pontos de integração",
+          "references": [
+            "WI-01"
+          ]
+        },
+        {
+          "id": "WI-04",
+          "title": "Revisar opções de tecnologia com o responsável",
+          "references": [
+            "WI-03"
+          ]
+        },
+        {
+          "id": "WI-05",
+          "title": "Preparar animação de referência",
+          "references": [
+            "WI-02",
+            "WI-04"
+          ]
+        },
+        {
+          "id": "WI-06",
+          "title": "Integrar estados visuais do ataque",
+          "references": [
+            "WI-05"
+          ]
+        },
+        {
+          "id": "WI-07",
+          "title": "Verificar transições visuais",
+          "references": [
+            "WI-06",
+            "WI-05"
+          ]
+        },
+        {
+          "id": "WI-08",
+          "title": "Comparar cenários de ataque",
+          "references": [
+            "WI-06"
+          ]
+        },
+        {
+          "id": "WI-09",
+          "title": "Avaliar compatibilidade no modpack",
+          "references": [
+            "WI-06"
+          ]
+        },
+        {
+          "id": "WI-10",
+          "title": "Medir desempenho do cenário",
+          "references": [
+            "WI-06"
+          ]
+        },
+        {
+          "id": "WI-11",
+          "title": "Documentar instalação e teste",
+          "references": [
+            "WI-09"
+          ]
+        },
+        {
+          "id": "WI-12",
+          "title": "Revisar evidências e limites da versão",
+          "references": [
+            "WI-07",
+            "WI-08",
+            "WI-10",
+            "WI-11"
+          ]
+        }
+      ]
+    }
+  }
+}

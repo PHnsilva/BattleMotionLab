@@ -1,0 +1,18 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": ".mytools/nodiagramn/verificar-transicao.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": ".mytools/nodiagramn/verificar-transicao.png"
+    },
+    {
+      "kind": "diagram-trace",
+      "path": ".mytools/nodiagramn/verificar-transicao.trace.json"
+    }
+  ],
+  "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor."
+}
