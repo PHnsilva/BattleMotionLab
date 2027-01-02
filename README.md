@@ -1,4 +1,4 @@
-# <img src="docs/assets/arceus.png" width="30" height="40" align="middle" alt="Arceus"> ArceusLab - Coliseu
+# <img src="docs/assets/arceus.png" width="30" height="40" align="top" alt="Arceus"> ArceusLab - Coliseu
 
 <!-- Imagem de Arceus adaptada de https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/493.png -->
 
@@ -19,6 +19,7 @@ Refinamento de efeitos de campo em batalhas e catálogo de animações integrado
 - [Status do projeto](#status-do-projeto)
 - [Sobre o projeto](#sobre-o-projeto)
 - [Funcionalidades do MVP](#funcionalidades-do-mvp)
+- [Planejamento do MVP](#planejamento-do-mvp)
 - [Componentes previstos](#componentes-previstos)
 - [Tecnologias](#tecnologias)
 - [Arquitetura e implantação](#arquitetura-e-implantação)
@@ -50,7 +51,8 @@ O alvo é o Minecraft Java com Fabric. O Cobblemon fornece o contexto de Pokémo
 
 ### Efeitos de campo
 
-- Revisar as cenas existentes e refinar entrada, permanência, saída e interrupção dos efeitos.
+- Refinar os ataques de efeito de ambiente existentes, incluindo entrada, permanência, saída e interrupção.
+- Adicionar os efeitos ausentes no recorte validado.
 - Avaliar Trick Room e os exemplos de terrenos de grama, elétrico, de água e psíquico na combinação alvo.
 - Registrar o resultado da verificação visual e identificar recursos que ainda precisem de ajuste.
 
@@ -62,6 +64,15 @@ O alvo é o Minecraft Java com Fabric. O Cobblemon fornece o contexto de Pokémo
 - Demonstrar animações existentes e investigar a fonte de disponibilidade para o jogador.
 
 A criação de todas as animações específicas por Pokémon e ataque fica fora do MVP.
+
+## Planejamento do MVP
+
+| Período planejado | Entrega |
+| --- | --- |
+| 2 a 10 de janeiro de 2027 | Revisar, refinar e complementar os efeitos de ambiente. |
+| 11 a 17 de janeiro de 2027 | Integrar o catálogo à Pokédex, demonstrar animações existentes e validar o MVP. |
+
+A semana adicional estende o término proposto para 17 de janeiro. Consulte o [plano de entregas](docs/planejamento/plano-de-entregas.md).
 
 ## Componentes previstos
 
@@ -151,7 +162,7 @@ Os documentos em `docs` também têm versões em PDF.
 - A fonte de IDs, regiões, formas e disponibilidade do jogador precisa ser confirmada.
 - APIs externas, como PokéAPI, são candidatas a complementar metadados. A integração depende de avaliação.
 - A reutilização de recursos exige verificação de autoria e permissões.
-- O período de encerramento do MVP e os critérios de desempenho ainda precisam de confirmação.
+- O término está planejado para 17 de janeiro de 2027. Os critérios de desempenho ainda precisam de definição.
 
 ## 🤝 Contribuição e revisão
 

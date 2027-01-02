@@ -10,7 +10,7 @@ Aprimorar os efeitos de campo no Cobbleverse para Minecraft Fabric e permitir qu
 
 ### Efeitos e ambientes de combate
 
-Revisar o material já preparado pela equipe, selecionar o que pode ser reaproveitado e refinar as cenas que precisem de melhoria. Os exemplos informados incluem Trick Room e os terrenos de grama, elétrico, de água e psíquico. A correspondência de cada exemplo com os efeitos disponíveis na versão alvo será verificada.
+Revisar as implementações existentes dos ataques de efeito de ambiente, refinar as cenas e transições e adicionar os efeitos ausentes no recorte validado. Os exemplos informados incluem Trick Room e os terrenos de grama, elétrico, de água e psíquico. A correspondência de cada exemplo com os efeitos disponíveis na versão alvo será verificada.
 
 ### Catálogo da Pokédex
 
@@ -28,7 +28,7 @@ Os cards devem demonstrar as animações existentes no Cobbleverse que puderem s
 
 ## Decisões pendentes
 
-- Confirmar o nome final, o período do MVP e a combinação exata de versões.
+- Confirmar a combinação exata de versões e o recorte dos efeitos a adicionar.
 - Revisar em jogo as cenas existentes e definir os efeitos aceitos.
 - Confirmar a fonte de IDs, regiões, formas e disponibilidade para o jogador.
 - Verificar os direitos de reutilização e o modo de demonstrar as animações no catálogo.
