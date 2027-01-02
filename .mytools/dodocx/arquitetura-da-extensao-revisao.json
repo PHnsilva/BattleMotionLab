@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../../docs/arquitetura/arquitetura-da-extensao.md",
+    "sha256": "53611c12e19204a2bd26b78a039d029993ef0c3fbe9ed61a56ded249a3721f22"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

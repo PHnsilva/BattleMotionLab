@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../../docs/planejamento/plano-de-entregas.md",
+    "sha256": "1f82fcd1305ac0d65724d62fb97654877a50139feec626cecd4697aa7aa34cb5"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

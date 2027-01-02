@@ -1,274 +1,55 @@
-# Casos de uso
+# Casos de uso e validação
 
-Projeto BattleMotionLab · battle-motion
+## UC-01 · Observar efeito de campo
 
-Revisão r2
+**Ator** · Jogador.
 
-### UC-01 · Visualizar ataque
+**Pré-condições** · Instância compatível e efeito incluído no recorte.
 
-Ator
+1. O jogador aciona o efeito durante o combate.
+2. A apresentação mostra a animação e o ambiente previstos.
+3. Ao concluir ou interromper o efeito, a cena retorna ao estado esperado.
 
-Jogador
+**Requisitos** · RF-01 e RF-02.
 
-Gatilho
+## UC-02 · Abrir catálogo
 
-Acionar um ataque no jogo
+**Ator** · Jogador.
 
-Pré-condições
+1. O jogador abre a Pokédex e aciona o botão do catálogo.
+2. O catálogo apresenta as regiões disponíveis.
+3. O jogador escolhe uma região para consultar seus Pokémon.
 
-- Instância de teste compatível e personagem selecionado
+**Requisitos** · RF-03, RF-04 e RNF-01.
 
-Passos
+## UC-03 · Consultar Pokémon e animações
 
-1. Selecionar cenário e personagem aprovados
-2. Acionar ataque
-3. Observar preparação, execução e retorno
+**Ator** · Jogador.
 
-Alternativas e exceções
+1. O jogador navega pelas linhas de uma região, ordenadas pelo ID.
+2. Seleciona um Pokémon.
+3. A apresentação se expande na área da Pokédex e os cards aparecem abaixo.
+4. Ao selecionar um card disponível, o jogador observa a animação correspondente.
+5. O jogador retorna à lista ou seleciona outro Pokémon.
 
-- Se não houver animação para o ataque, manter o comportamento original e registrar a limitação.
+A reprodução dos recursos disponíveis deve ser verificada. Cards sem recurso confirmado precisam indicar a indisponibilidade.
 
-Resultado
+**Requisitos** · RF-04, RF-05, RF-06 e RNF-01.
 
-O jogador observa o ataque e o retorno ao estado visual esperado.
+## UC-04 · Consultar disponibilidade
 
-Requisitos
+**Ator** · Jogador.
 
-- RF-01
-- RF-02
-- RF-03
+1. O jogador abre o detalhe de um Pokémon.
+2. O catálogo apresenta a informação de disponibilidade obtida da fonte validada.
+3. Se a informação não estiver disponível, a interface indica a limitação como proposta a validar.
 
-Fontes SRC-02
+**Requisitos** · RF-07.
 
-### UC-02 · Verificar transição
+## Verificações do projeto
 
-Ator
-
-Testador
-
-Gatilho
-
-Encerrar ou interromper um ataque
-
-Pré-condições
-
-- Ataque de referência em execução
-
-Passos
-
-1. Executar ataque
-2. Observar retorno ao estado anterior
-3. Registrar evidência
-
-Alternativas e exceções
-
-- Se houver transição incorreta, registrar a cena e a versão.
-
-Resultado
-
-Evidência da transição visual registrada.
-
-Requisitos
-
-- RF-05
-- RNF-02
-
-Fontes SRC-02
-
-### UC-03 · Comparar ataques
-
-Ator
-
-Testador
-
-Gatilho
-
-Comparar o cenário de referência
-
-Pré-condições
-
-- Cenas e versões registradas
-
-Passos
-
-1. Selecionar ataques de referência
-2. Executar cada cena
-3. Registrar diferenças
-
-Alternativas e exceções
-
-- Se as condições divergirem, repetir a comparação em condições equivalentes.
-
-Resultado
-
-Diferenças visuais documentadas.
-
-Requisitos
-
-- RF-04
-
-Fontes SRC-02
-
-### UC-04 · Verificar compatibilidade
-
-Ator
-
-Testador
-
-Gatilho
-
-Carregar o mod na instância de teste
-
-Pré-condições
-
-- Versões alvo e dependências confirmadas
-
-Passos
-
-1. Preparar instância com versões aprovadas
-2. Carregar o mod
-3. Executar cenário e registrar falhas
-
-Alternativas e exceções
-
-- Se a instância falhar, registrar o erro e interromper o teste.
-
-Resultado
-
-Compatibilidade da combinação registrada.
-
-Requisitos
-
-- RAS-01
-
-Fontes SRC-02
-
-### UC-05 · Medir desempenho
-
-Ator
-
-Testador
-
-Gatilho
-
-Executar a medição controlada
-
-Pré-condições
-
-- Cenário e ambiente registrados
-
-Passos
-
-1. Preparar cenário controlado
-2. Medir sem e com a alteração
-3. Registrar condições e resultados
-
-Alternativas e exceções
-
-- Se a medição não for comparável, registrar a limitação.
-
-Resultado
-
-Medições com e sem mod disponíveis para revisão.
-
-Requisitos
-
-- RNF-01
-
-Fontes SRC-02
-
-### UC-06 · Instalar para teste
-
-Ator
-
-Jogador
-
-Gatilho
-
-Preparar o ambiente de teste
-
-Pré-condições
-
-- Versões e origem dos arquivos conferidas
-
-Passos
-
-1. Consultar versões verificadas
-2. Instalar dependências aprovadas
-3. Abrir a instância de teste
-
-Alternativas e exceções
-
-- Se houver incompatibilidade, não prosseguir com a instalação.
-
-Resultado
-
-Instância de teste preparada ou impedimento registrado.
-
-Requisitos
-
-- RF-06
-
-Fontes SRC-02
-
-## Dúvidas em aberto
-
-### Q-01
-
-Pergunta
-
-Quais personagens entram no primeiro recorte?
-
-Fontes SRC-02
-
-### Q-02
-
-Pergunta
-
-Qual versão e carregador serão usados?
-
-Fontes SRC-02
-
-### Q-03
-
-Pergunta
-
-Que tecnologias devem ser adotadas?
-
-Fontes SRC-02
-
-### Q-04
-
-Pergunta
-
-Quais decisões seguem abertas?
-
-Fontes SRC-02
-
-### Q-05
-
-Pergunta
-
-Quais ataques e cenas entram na primeira entrega?
-
-Fontes SRC-02
-
-### Q-06
-
-Pergunta
-
-Qual limite de desempenho será aceito e em qual ambiente?
-
-Fontes SRC-02
-
-### Q-07
-
-Pergunta
-
-Haverá suporte a multiplayer e como será distribuído o mod?
-
-Fontes SRC-02
-
-## Fontes
-
-- SRC-02 · Propostas de refinamento da entrevista, sujeitas a revisão · revisão r1
+- **Cenas de campo** · Registrar efeito, versão, resultado e transições para RF-01 e RF-02.
+- **Catálogo** · Conferir regiões, IDs, ordenação, seleção e cards para RF-03 a RF-06.
+- **Animações** · Comparar o recurso demonstrado com o Pokémon e o movimento ou pose indicados no card.
+- **Disponibilidade** · Comparar a informação exibida com a fonte validada para RF-07.
+- **Compatibilidade e desempenho** · Registrar a combinação testada e medições para RAS-01 e RNF-02.

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../../docs/especificacao/casos-de-uso.md",
+    "sha256": "4529e9469a6b1d8456a81b237c4c48472a3dab13e5d17b8b064b3c8de80b5648"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

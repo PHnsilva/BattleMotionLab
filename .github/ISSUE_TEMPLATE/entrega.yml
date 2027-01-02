@@ -1,0 +1,39 @@
+name: Entrega do projeto
+description: Proposta de trabalho com resultado verificável
+title: "[Entrega] "
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Descreva o resultado observável da entrega.
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Escopo e rastreabilidade
+      description: Relacione requisitos, casos de uso e documentos pertinentes.
+    validations:
+      required: true
+  - type: textarea
+    id: aceite
+    attributes:
+      label: Critérios de aceite
+      description: Liste verificações observáveis em uma lista de tarefas.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencias
+    attributes:
+      label: Dependências
+      description: Indique issues ou decisões necessárias. Registre quando não houver.
+    validations:
+      required: true
+  - type: textarea
+    id: validacao
+    attributes:
+      label: Validação e evidências
+      description: Informe o procedimento, o ambiente e a evidência esperada.
+    validations:
+      required: true

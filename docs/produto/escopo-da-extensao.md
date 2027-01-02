@@ -1,74 +1,39 @@
-# Escopo da extensão
+# Escopo do Coliseu Monstral
 
-Projeto BattleMotionLab · battle-motion
+Coliseu Monstral é o nome de trabalho proposto. O repositório mantém o nome BattleMotionLab até a equipe decidir a denominação final.
 
-Revisão r2
+## Objetivo
 
-## Escopo
+Aprimorar os efeitos de campo no Cobbleverse para Minecraft Fabric e permitir que o jogador consulte Pokémon e demonstre suas animações existentes na Pokédex.
 
-Proposta de um mod para melhorar as animações dos ataques e das lutas no modpack Cobbleverse, de Minecraft. O recorte de personagens, a versão alvo e as tecnologias ainda serão escolhidos. A primeira entrega proposta se concentra na apresentação visual e preserva as regras de combate existentes.
+## MVP informado
 
-Fontes SRC-01
+### Efeitos e ambientes de combate
 
-## Dúvidas em aberto
+Revisar o material já preparado pela equipe, selecionar o que pode ser reaproveitado e refinar as cenas que precisem de melhoria. Os exemplos informados incluem Trick Room e os terrenos de grama, elétrico, de água e psíquico. A correspondência de cada exemplo com os efeitos disponíveis na versão alvo será verificada.
 
-### Q-01
+### Catálogo da Pokédex
 
-Pergunta
+Adicionar um botão que abre o catálogo de Pokémon conhecidos. Organizar a navegação por regiões, como Kanto, com os Pokémon em linhas e ordenados pelo ID do catálogo de referência. Ao selecionar um Pokémon, expandir sua apresentação na área da Pokédex e mostrar abaixo os cards.
 
-Quais personagens entram no primeiro recorte?
+Os cards devem demonstrar as animações existentes no Cobbleverse que puderem ser reaproveitadas. Mapear espécie, forma, movimento e recurso de animação antes de apresentar um recurso como disponível. A informação sobre quais Pokémon o jogador possui ou pode utilizar depende de verificação na fonte do modpack.
 
-Fontes SRC-02
+## Limites
 
-### Q-02
+- A cobertura do catálogo depende da fonte de Pokémon conhecida e validada.
+- A produção de todas as animações específicas de cada ataque e Pokémon fica para entregas futuras.
+- Recursos ausentes devem ser identificados como indisponíveis.
+- A proposta inicial preserva as regras e o dano do combate.
+- A licença, a distribuição e o suporte a multiplayer precisam de decisão.
 
-Pergunta
+## Decisões pendentes
 
-Qual versão e carregador serão usados?
+- Confirmar o nome final, o período do MVP e a combinação exata de versões.
+- Revisar em jogo as cenas existentes e definir os efeitos aceitos.
+- Confirmar a fonte de IDs, regiões, formas e disponibilidade para o jogador.
+- Verificar os direitos de reutilização e o modo de demonstrar as animações no catálogo.
+- Definir limites de desempenho e a abrangência da validação.
 
-Fontes SRC-02
+## Responsabilidades
 
-### Q-03
-
-Pergunta
-
-Que tecnologias devem ser adotadas?
-
-Fontes SRC-02
-
-### Q-04
-
-Pergunta
-
-Quais decisões seguem abertas?
-
-Fontes SRC-02
-
-### Q-05
-
-Pergunta
-
-Quais ataques e cenas entram na primeira entrega?
-
-Fontes SRC-02
-
-### Q-06
-
-Pergunta
-
-Qual limite de desempenho será aceito e em qual ambiente?
-
-Fontes SRC-02
-
-### Q-07
-
-Pergunta
-
-Haverá suporte a multiplayer e como será distribuído o mod?
-
-Fontes SRC-02
-
-## Fontes
-
-- SRC-01 · Escopo informado por Pedro nesta conversa · revisão r1
-- SRC-02 · Propostas de refinamento da entrevista, sujeitas a revisão · revisão r1
+Pedro organiza as demandas e a revisão técnica. Gabriel Jorge é o responsável pelo projeto e idealizador. Gabriel e Antônio atuam como desenvolvedores.

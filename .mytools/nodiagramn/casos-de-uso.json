@@ -1,73 +1,51 @@
 {
   "version": 1,
   "diagram": "usecase",
-  "title": "BattleMotionLab",
-  "system": "BattleMotionLab",
+  "title": "Coliseu Monstral · MVP",
+  "system": "Coliseu Monstral",
   "actors": [
     {
-      "id": "actor_93ff8e69892ebea9471e",
+      "id": "jogador",
       "name": "Jogador"
-    },
-    {
-      "id": "actor_4f5d4b8e58b49599a189",
-      "name": "Testador"
     }
   ],
   "useCases": [
     {
       "id": "UC-01",
-      "name": "Visualizar ataque"
+      "name": "Observar efeito de campo"
     },
     {
       "id": "UC-02",
-      "name": "Verificar transição"
+      "name": "Abrir catálogo"
     },
     {
       "id": "UC-03",
-      "name": "Comparar ataques"
+      "name": "Consultar Pokémon e animações"
     },
     {
       "id": "UC-04",
-      "name": "Verificar compatibilidade"
-    },
-    {
-      "id": "UC-05",
-      "name": "Medir desempenho"
-    },
-    {
-      "id": "UC-06",
-      "name": "Instalar para teste"
+      "name": "Consultar disponibilidade"
     }
   ],
   "relationships": [
     {
-      "from": "actor_93ff8e69892ebea9471e",
+      "from": "jogador",
       "to": "UC-01",
       "type": "association"
     },
     {
-      "from": "actor_4f5d4b8e58b49599a189",
+      "from": "jogador",
       "to": "UC-02",
       "type": "association"
     },
     {
-      "from": "actor_4f5d4b8e58b49599a189",
+      "from": "jogador",
       "to": "UC-03",
       "type": "association"
     },
     {
-      "from": "actor_4f5d4b8e58b49599a189",
+      "from": "jogador",
       "to": "UC-04",
-      "type": "association"
-    },
-    {
-      "from": "actor_4f5d4b8e58b49599a189",
-      "to": "UC-05",
-      "type": "association"
-    },
-    {
-      "from": "actor_93ff8e69892ebea9471e",
-      "to": "UC-06",
       "type": "association"
     }
   ]

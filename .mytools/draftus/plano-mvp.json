@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "namespace": "coliseu-mvp",
+  "target": {
+    "owner": "PHnsilva",
+    "ownerType": "user",
+    "repositories": [
+      "PHnsilva/BattleMotionLab"
+    ],
+    "projectTitle": "coliseu-mvp"
+  },
+  "profile": "kanban",
+  "typeMode": "labels",
+  "flow": {
+    "activeStatuses": [
+      "In progress"
+    ],
+    "doneStatuses": [
+      "Done"
+    ]
+  },
+  "dependencies": true,
+  "milestones": [],
+  "fieldNames": {
+    "Status": "Status",
+    "Priority": "Priority",
+    "Tamanho": "Tamanho",
+    "Funcionalidade": "Funcionalidade",
+    "Sprint": "Sprint",
+    "Peso": "Peso",
+    "Início planejado": "Início planejado",
+    "Entrega planejada": "Entrega planejada"
+  },
+  "defaults": {
+    "type": "Task",
+    "priority": "Medium",
+    "size": "M"
+  },
+  "rules": {
+    "typeByKind": {
+      "feature": "Feature",
+      "bug": "Bug",
+      "task": "Task",
+      "test": "Task",
+      "docs": "Task"
+    },
+    "priorityByImpact": {
+      "critical": "Urgent",
+      "high": "High",
+      "normal": "Medium",
+      "low": "Low"
+    },
+    "sizeByEffort": {
+      "small": "S",
+      "medium": "M",
+      "large": "L"
+    }
+  },
+  "calendar": [],
+  "fields": [
+    {
+      "name": "Status",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Backlog",
+        "Ready",
+        "In progress",
+        "In review",
+        "Done"
+      ]
+    },
+    {
+      "name": "Priority",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Urgent",
+        "High",
+        "Medium",
+        "Low"
+      ]
+    },
+    {
+      "name": "Tamanho",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "name": "Funcionalidade",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Investigação",
+        "Efeitos",
+        "Catálogo",
+        "Animações",
+        "Validação"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "Kanban",
+      "preset": "Kanban",
+      "layout": "BOARD_LAYOUT",
+      "filter": "is:open",
+      "columns": "Status",
+      "visible": [
+        "Title",
+        "Status",
+        "Labels",
+        "Priority",
+        "Tamanho",
+        "Funcionalidade"
+      ]
+    },
+    {
+      "name": "Por funcionalidade",
+      "preset": "Por funcionalidade",
+      "layout": "TABLE_LAYOUT",
+      "group": "Funcionalidade",
+      "visible": [
+        "Title",
+        "Status",
+        "Labels",
+        "Priority",
+        "Tamanho"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "key": "MVP-01",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Inventariar efeitos e recursos existentes",
+      "objective": "Identificar o que pode ser reaproveitado e o que precisa de refinamento.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Investigação",
+      "sprint": null,
+      "dependsOn": [],
+      "tasks": [],
+      "acceptance": [
+        "Registrar versões, fontes, permissões e cenas disponíveis.",
+        "Separar efeitos de campo, movimentos e poses."
+      ],
+      "refs": [
+        "RF-01",
+        "RF-02",
+        "RAS-01"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 0
+    },
+    {
+      "key": "MVP-02",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Refinar efeitos de campo selecionados",
+      "objective": "Revisar os ambientes e transições dos efeitos do recorte.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Efeitos",
+      "sprint": null,
+      "dependsOn": [
+        "MVP-01"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Registrar cenas de referência e resultados de entrada, permanência e saída.",
+        "Verificar os efeitos na combinação alvo."
+      ],
+      "refs": [
+        "RF-01",
+        "RF-02",
+        "RNF-02"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 1
+    },
+    {
+      "key": "MVP-03",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Validar dados do catálogo",
+      "objective": "Mapear IDs, regiões, formas e disponibilidade do jogador.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Catálogo",
+      "sprint": null,
+      "dependsOn": [
+        "MVP-01"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Confirmar a fonte local e a ordenação por ID.",
+        "Documentar o significado e os limites da disponibilidade."
+      ],
+      "refs": [
+        "RF-04",
+        "RF-07"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 2
+    },
+    {
+      "key": "MVP-04",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Integrar catálogo à Pokédex",
+      "objective": "Permitir navegar por região e selecionar Pokémon.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Catálogo",
+      "sprint": null,
+      "dependsOn": [
+        "MVP-03"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Abrir o catálogo pelo botão da Pokédex.",
+        "Expandir o detalhe do Pokémon e permitir voltar à lista."
+      ],
+      "refs": [
+        "RF-03",
+        "RF-04",
+        "RF-05",
+        "RNF-01"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 3
+    },
+    {
+      "key": "MVP-05",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Demonstrar animações existentes nos cards",
+      "objective": "Associar os recursos verificados ao Pokémon selecionado.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Animações",
+      "sprint": null,
+      "dependsOn": [
+        "MVP-04"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Mapear as animações disponíveis por Pokémon, forma e movimento ou pose.",
+        "Demonstrar os recursos verificados nos cards e identificar indisponibilidades."
+      ],
+      "refs": [
+        "RF-06",
+        "RG-02"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 4
+    },
+    {
+      "key": "MVP-06",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Validar a entrega no jogo",
+      "objective": "Registrar os resultados de navegação, efeitos e desempenho.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Validação",
+      "sprint": null,
+      "dependsOn": [
+        "MVP-02",
+        "MVP-05"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Registrar versões, cenas, resultados e falhas.",
+        "Verificar os critérios de aceite definidos com Pedro."
+      ],
+      "refs": [
+        "RNF-01",
+        "RNF-02",
+        "RAS-01"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "preserveContent": false,
+      "planning": {},
+      "order": 5
+    }
+  ],
+  "ordered": [
+    "MVP-01",
+    "MVP-02",
+    "MVP-03",
+    "MVP-04",
+    "MVP-05",
+    "MVP-06"
+  ],
+  "warnings": [],
+  "limitations": [
+    "Tipos nativos existentes são reutilizados; o modo por rótulos type:* dispensa tipos globais e exibe Labels nas views.",
+    "Milestones são criados ou reutilizados por repositório e associados às issues declaradas; a API não define os marcadores do Roadmap.",
+    "Roadmap recebe campos de data quando selecionado. Datas não são inferidas; um template configurado preserva sua seleção de datas, marcadores e workflows.",
+    "Workflows internos não são criados/editados por esta versão; projetos copiados preservam workflows configurados, exceto auto-add.",
+    "Métricas de fluxo são consultadas somente quando solicitadas e retornam um resumo compacto; não são geradas em cada organização.",
+    "Relação de bloqueio representa dependência e não impede tecnicamente iniciar ou fechar uma issue."
+  ],
+  "digest": "7bd0eedea8416de86100045db3f96a88c6909747af1d7f362011c3ab391f6b9b"
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Navegação do catálogo · proposta",
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "initial"
+    },
+    {
+      "id": "pokedex",
+      "type": "action",
+      "name": "Abrir catálogo pela Pokédex"
+    },
+    {
+      "id": "regiao",
+      "type": "action",
+      "name": "Escolher região"
+    },
+    {
+      "id": "lista",
+      "type": "action",
+      "name": "Ver Pokémon em ordem de ID"
+    },
+    {
+      "id": "selecionar",
+      "type": "action",
+      "name": "Selecionar Pokémon"
+    },
+    {
+      "id": "detalhe",
+      "type": "action",
+      "name": "Expandir detalhe e mostrar cards"
+    },
+    {
+      "id": "reproduzir",
+      "type": "action",
+      "name": "Demonstrar animação disponível"
+    },
+    {
+      "id": "fim",
+      "type": "final"
+    }
+  ],
+  "flows": [
+    {
+      "from": "inicio",
+      "to": "pokedex"
+    },
+    {
+      "from": "pokedex",
+      "to": "regiao"
+    },
+    {
+      "from": "regiao",
+      "to": "lista"
+    },
+    {
+      "from": "lista",
+      "to": "selecionar"
+    },
+    {
+      "from": "selecionar",
+      "to": "detalhe"
+    },
+    {
+      "from": "detalhe",
+      "to": "reproduzir"
+    },
+    {
+      "from": "reproduzir",
+      "to": "fim"
+    }
+  ],
+  "direction": "vertical",
+  "presentation": {
+    "theme": "classic"
+  }
+}

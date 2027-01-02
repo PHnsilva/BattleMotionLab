@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Efeito de campo · proposta",
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "initial"
+    },
+    {
+      "id": "efeito",
+      "type": "action",
+      "name": "Acionar efeito no combate"
+    },
+    {
+      "id": "ambiente",
+      "type": "action",
+      "name": "Apresentar animação e ambiente"
+    },
+    {
+      "id": "retorno",
+      "type": "action",
+      "name": "Restaurar estado visual ao encerrar"
+    },
+    {
+      "id": "fim",
+      "type": "final"
+    }
+  ],
+  "flows": [
+    {
+      "from": "inicio",
+      "to": "efeito"
+    },
+    {
+      "from": "efeito",
+      "to": "ambiente"
+    },
+    {
+      "from": "ambiente",
+      "to": "retorno"
+    },
+    {
+      "from": "retorno",
+      "to": "fim"
+    }
+  ],
+  "direction": "vertical",
+  "presentation": {
+    "theme": "classic"
+  }
+}

@@ -1,85 +1,21 @@
-# Fluxos de interface
+# Experiência visual da Pokédex
 
-Projeto BattleMotionLab · battle-motion
+## Navegação proposta
 
-Revisão r2
+1. O jogador abre a Pokédex e encontra o botão do catálogo.
+2. O catálogo apresenta seções por região.
+3. Os Pokémon aparecem em linhas, ordenados pelo ID do catálogo.
+4. Ao selecionar um Pokémon, sua apresentação ocupa a área da Pokédex e os cards de animações aparecem abaixo.
+5. O jogador seleciona um card disponível para observar a animação e consegue retornar à lista.
 
-### UI-01
+## Cards de animação
 
-Nome
+Os cards demonstram recursos existentes do Cobbleverse que forem verificados para o Pokémon selecionado. O vínculo entre espécie, forma, movimento ou pose e recurso precisa ser confirmado. Se um recurso estiver ausente, a interface deve indicar a limitação como proposta a validar.
 
-Interação visual durante um ataque
+## Disponibilidade
 
-Casos de uso
+A informação sobre o Pokémon que o jogador possui ou pode utilizar precisa ser conferida na fonte do Cobbleverse. A diferença entre visto, capturado e utilizável ainda será definida.
 
-- UC-01
+## Verificação
 
-Passos
-
-1. O jogador aciona um ataque no cenário de referência.
-2. A apresentação visual mostra a preparação e a execução propostas.
-3. O personagem retorna ao estado visual esperado.
-
-Fontes SRC-02
-
-## Dúvidas em aberto
-
-### Q-01
-
-Pergunta
-
-Quais personagens entram no primeiro recorte?
-
-Fontes SRC-02
-
-### Q-02
-
-Pergunta
-
-Qual versão e carregador serão usados?
-
-Fontes SRC-02
-
-### Q-03
-
-Pergunta
-
-Que tecnologias devem ser adotadas?
-
-Fontes SRC-02
-
-### Q-04
-
-Pergunta
-
-Quais decisões seguem abertas?
-
-Fontes SRC-02
-
-### Q-05
-
-Pergunta
-
-Quais ataques e cenas entram na primeira entrega?
-
-Fontes SRC-02
-
-### Q-06
-
-Pergunta
-
-Qual limite de desempenho será aceito e em qual ambiente?
-
-Fontes SRC-02
-
-### Q-07
-
-Pergunta
-
-Haverá suporte a multiplayer e como será distribuído o mod?
-
-Fontes SRC-02
-
-## Fontes
-
-- SRC-02 · Propostas de refinamento da entrevista, sujeitas a revisão · revisão r1
+Validar a descoberta do botão, a troca de região, a ordem dos IDs, a expansão do detalhe, a demonstração de uma animação existente e o retorno à lista.

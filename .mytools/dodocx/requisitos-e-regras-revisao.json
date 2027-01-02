@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../docs/especificacao/requisitos-e-regras.md",
+    "sha256": "29f10c830179e35c87c06f6ce5454e622339186d39b3f53062a81a362d4dd396"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}
