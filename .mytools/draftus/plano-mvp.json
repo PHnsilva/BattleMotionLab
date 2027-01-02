@@ -5,7 +5,7 @@
     "owner": "PHnsilva",
     "ownerType": "user",
     "repositories": [
-      "PHnsilva/BattleMotionLab"
+      "PHnsilva/ArceusLab-Coliseu"
     ],
     "projectTitle": "coliseu-mvp"
   },
@@ -133,7 +133,7 @@
   "issues": [
     {
       "key": "MVP-01",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Inventariar efeitos e recursos existentes",
       "objective": "Identificar o que pode ser reaproveitado e o que precisa de refinamento.",
       "type": "Task",
@@ -162,7 +162,7 @@
     },
     {
       "key": "MVP-02",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Refinar efeitos de campo selecionados",
       "objective": "Revisar os ambientes e transições dos efeitos do recorte.",
       "type": "Task",
@@ -193,7 +193,7 @@
     },
     {
       "key": "MVP-03",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Validar dados do catálogo",
       "objective": "Mapear IDs, regiões, formas e disponibilidade do jogador.",
       "type": "Task",
@@ -223,7 +223,7 @@
     },
     {
       "key": "MVP-04",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Integrar catálogo à Pokédex",
       "objective": "Permitir navegar por região e selecionar Pokémon.",
       "type": "Task",
@@ -255,7 +255,7 @@
     },
     {
       "key": "MVP-05",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Demonstrar animações existentes nos cards",
       "objective": "Associar os recursos verificados ao Pokémon selecionado.",
       "type": "Task",
@@ -285,7 +285,7 @@
     },
     {
       "key": "MVP-06",
-      "repo": "PHnsilva/BattleMotionLab",
+      "repo": "PHnsilva/ArceusLab-Coliseu",
       "title": "Validar a entrega no jogo",
       "objective": "Registrar os resultados de navegação, efeitos e desempenho.",
       "type": "Task",

@@ -1,6 +1,6 @@
-# Escopo do Arceus Kolossaio
+# Escopo do ArceusLab - Coliseu
 
-Arceus Kolossaio é o nome de trabalho proposto. O repositório mantém o nome BattleMotionLab até a equipe decidir a denominação final.
+ArceusLab - Coliseu é o nome do projeto. O endereço do repositório usa ArceusLab-Coliseu.
 
 ## Objetivo
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "title": "Arceus Kolossaio · implantação global",
+  "title": "ArceusLab - Coliseu · implantação global",
   "environment": "Minecraft Fabric · ambiente proposto",
   "direction": "horizontal",
   "summary": "Visão de execução proposta. O servidor dedicado é opcional. Em jogo local, o servidor integrado executa no computador do jogador.",
@@ -30,7 +30,7 @@
       "id": "modcliente",
       "parent": "pc",
       "kind": "system",
-      "name": "Arceus Kolossaio · cliente",
+      "name": "ArceusLab - Coliseu · cliente",
       "technology": "Mod Fabric · Java",
       "responsibility": "Apresenta efeitos e catálogo de animações.",
       "status": "proposto"
@@ -48,7 +48,7 @@
       "id": "modservidor",
       "parent": "host",
       "kind": "system",
-      "name": "Arceus Kolossaio · servidor",
+      "name": "ArceusLab - Coliseu · servidor",
       "technology": "Mod Fabric · Java",
       "responsibility": "Integra eventos de combate quando necessário.",
       "status": "proposto"

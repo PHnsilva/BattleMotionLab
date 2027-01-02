@@ -1,4 +1,4 @@
-# Instruções do Arceus Kolossaio
+# Instruções do ArceusLab - Coliseu
 
 ## Responsabilidades
 

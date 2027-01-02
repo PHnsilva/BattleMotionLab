@@ -14,7 +14,7 @@ A sequência será refinada por Pedro com Gabriel Jorge e os desenvolvedores. A 
 
 ## Issues anteriores
 
-As issues [#14 a #25](https://github.com/PHnsilva/BattleMotionLab/issues?q=is%3Aissue) pertencem ao planejamento anterior. Permanecem preservadas até a revisão do novo escopo. Seus critérios e dependências precisam ser reavaliados.
+As issues [#14 a #25](https://github.com/PHnsilva/ArceusLab-Coliseu/issues?q=is%3Aissue) pertencem ao planejamento anterior. Permanecem preservadas até a revisão do novo escopo. Seus critérios e dependências precisam ser reavaliados.
 
 ## Critério de conclusão
 

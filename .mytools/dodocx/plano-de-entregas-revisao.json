@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": {
-    "path": "../../docs/planejamento/plano-de-entregas.md",
-    "sha256": "1f82fcd1305ac0d65724d62fb97654877a50139feec626cecd4697aa7aa34cb5"
+    "path": "../docs/planejamento/plano-de-entregas.md",
+    "sha256": "66d7a5aa5d5b57652fa90ae1d5ca977becdcc15cbf8ce9b90b6884738d89a8c6"
   },
   "findings": [],
   "limitations": [

@@ -1,8 +1,8 @@
-# Arceus Kolossaio
+# ArceusLab - Coliseu
 
 **Mod proposto para Minecraft Java com Fabric e Cobbleverse.**
 
-Arceus Kolossaio combina Arceus com *Kolossaio*, transliteração de [«Κολοσσαίο»](https://www.colosseodiroma.it/gr), o nome grego moderno do Coliseu. O nome é uma proposta de trabalho. O repositório continua registrado como BattleMotionLab.
+ArceusLab - Coliseu é o projeto de efeitos de campo e catálogo de animações para Cobbleverse. O endereço do repositório usa ArceusLab-Coliseu.
 
 O objetivo é refinar os efeitos visuais de campo nas batalhas e permitir que o jogador veja animações existentes em um catálogo integrado à Pokédex.
 
@@ -81,8 +81,8 @@ Os avatares são carregados das contas GitHub informadas. Antônio ainda não te
 
 ## Contribuições
 
-- [Contribuidores no GitHub](https://github.com/PHnsilva/BattleMotionLab/graphs/contributors) mostra os commits na branch padrão.
-- [Issues](https://github.com/PHnsilva/BattleMotionLab/issues) e [pull requests](https://github.com/PHnsilva/BattleMotionLab/pulls) registram as demandas e revisões.
+- [Contribuidores no GitHub](https://github.com/PHnsilva/ArceusLab-Coliseu/graphs/contributors) mostra os commits na branch padrão.
+- [Issues](https://github.com/PHnsilva/ArceusLab-Coliseu/issues) e [pull requests](https://github.com/PHnsilva/ArceusLab-Coliseu/pulls) registram as demandas e revisões.
 - Para contar commits, PRs, issues criadas e revisões por conta, execute `node scripts/contribuicoes.mjs` com o GitHub CLI autenticado. As contagens são independentes e não medem qualidade ou esforço.
 
 ## Licenças e distribuição

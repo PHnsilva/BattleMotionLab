@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process';
 
-const repo = 'PHnsilva/BattleMotionLab';
+const repo = 'PHnsilva/ArceusLab-Coliseu';
 const gh = process.env.GH_COMMAND || 'gh';
 function api(endpoint, paginate = false) {
   const args = ['api', endpoint, ...(paginate ? ['--paginate', '--slurp'] : [])];
