@@ -2,7 +2,7 @@
   "version": 1,
   "source": {
     "path": "../docs/especificacao/requisitos-e-regras.md",
-    "sha256": "29f10c830179e35c87c06f6ce5454e622339186d39b3f53062a81a362d4dd396"
+    "sha256": "16110a7298eda28e6d0ef94fcccd8cf9c9fef84d17f79a6b69315d945608b14e"
   },
   "findings": [],
   "limitations": [

@@ -30,11 +30,11 @@
     },
     {
       "key": "MVP-02",
-      "title": "Refinar efeitos de campo selecionados",
-      "objective": "Revisar os ambientes e transições dos efeitos do recorte.",
+      "title": "Refinar e completar efeitos de campo",
+      "objective": "Refinar os ambientes e transições existentes e adicionar os efeitos ausentes no recorte validado.",
       "acceptance": [
         "Registrar cenas de referência e resultados de entrada, permanência e saída.",
-        "Verificar os efeitos na combinação alvo."
+        "Adicionar os efeitos ausentes do recorte e verificar a combinação alvo."
       ],
       "dependsOn": [
         "MVP-01"
