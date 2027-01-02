@@ -1,4 +1,4 @@
-# ArceusLab - Coliseu
+# <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/493.png" width="56" height="56" alt="Arceus"> ArceusLab - Coliseu
 
 **Mod proposto para Minecraft Java com Fabric e Cobbleverse.**
 
@@ -14,37 +14,37 @@ Refinamento de efeitos de campo em batalhas e catálogo de animações integrado
 
 ## 📚 Índice
 
-- [Status do projeto](#-status-do-projeto)
-- [Sobre o projeto](#-sobre-o-projeto)
-- [Funcionalidades do MVP](#-funcionalidades-do-mvp)
-- [Componentes previstos](#-componentes-previstos)
-- [Tecnologias](#-tecnologias)
-- [Arquitetura e implantação](#-arquitetura-e-implantação)
-- [Execução local](#-execução-local)
-- [Build e testes](#-build-e-testes)
-- [Estrutura do repositório](#-estrutura-do-repositório)
-- [Documentação](#-documentação)
-- [Notas e limitações](#-notas-e-limitações)
+- [Status do projeto](#status-do-projeto)
+- [Sobre o projeto](#sobre-o-projeto)
+- [Funcionalidades do MVP](#funcionalidades-do-mvp)
+- [Componentes previstos](#componentes-previstos)
+- [Tecnologias](#tecnologias)
+- [Arquitetura e implantação](#arquitetura-e-implantação)
+- [Execução local](#execução-local)
+- [Build e testes](#build-e-testes)
+- [Estrutura do repositório](#estrutura-do-repositório)
+- [Documentação](#documentação)
+- [Notas e limitações](#notas-e-limitações)
 - [Contribuição e revisão](#-contribuição-e-revisão)
-- [Equipe](#-equipe)
+- [Equipe](#equipe)
 - [Licença](#-licença)
 
 ---
 
-## 🚧 Status do projeto
+## Status do projeto
 
 O repositório contém a documentação do MVP, os diagramas e a validação automatizada da documentação. A implementação executável do mod e a validação dentro do jogo ainda estão pendentes.
 
 > [!NOTE]
 > Os recursos e as tecnologias descritos como previstos dependem da confirmação das versões, das permissões de uso e dos testes no jogo.
 
-## 📝 Sobre o projeto
+## Sobre o projeto
 
 O **ArceusLab - Coliseu** busca melhorar a apresentação visual das batalhas no Cobbleverse. O projeto prevê o reaproveitamento e o refinamento de efeitos existentes, além de uma área na Pokédex para consultar Pokémon e demonstrar suas animações disponíveis.
 
 O alvo é o Minecraft Java com Fabric. O Cobblemon fornece o contexto de Pokémon e de combate a integrar. O catálogo deve aproveitar os recursos da instalação alvo e indicar o que ainda estiver indisponível.
 
-## ✨ Funcionalidades do MVP
+## Funcionalidades do MVP
 
 ### Efeitos de campo
 
@@ -61,7 +61,7 @@ O alvo é o Minecraft Java com Fabric. O Cobblemon fornece o contexto de Pokémo
 
 A criação de todas as animações específicas por Pokémon e ataque fica fora do MVP.
 
-## 🧩 Componentes previstos
+## Componentes previstos
 
 | Componente | Responsabilidade |
 | --- | --- |
@@ -72,7 +72,7 @@ A criação de todas as animações específicas por Pokémon e ataque fica fora
 
 As fronteiras de código serão definidas após a investigação dos pontos de integração.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 | Tecnologia | Papel | Situação |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ As fronteiras de código serão definidas após a investigação dos pontos de i
 
 A referência avaliada indica Minecraft 1.21.1 e Cobblemon 1.8.4. A equipe ainda precisa confirmar a combinação final de versões e dependências.
 
-## 🏗️ Arquitetura e implantação
+## Arquitetura e implantação
 
 A visão proposta considera o cliente e o servidor dedicado opcional. Em jogo local, o servidor integrado executa no computador do jogador. A necessidade de instalar o mod no servidor e os eventos a sincronizar dependem de validação.
 
@@ -93,7 +93,7 @@ A visão proposta considera o cliente e o servidor dedicado opcional. Em jogo lo
 
 [Abrir o diagrama em tamanho original](docs/arquitetura/diagramas/implantacao.png) · [Decisões de arquitetura](docs/arquitetura/arquitetura-da-extensao.md)
 
-## 🚀 Execução local
+## Execução local
 
 Ainda não há um mod executável publicado neste repositório. As instruções de instalação no jogo serão definidas junto com a primeira versão validada.
 
@@ -103,7 +103,7 @@ Para verificar a documentação localmente, instale Node.js 24 ou superior e exe
 node --test scripts/validar-documentacao.mjs
 ```
 
-## 🧪 Build e testes
+## Build e testes
 
 - A CI executa as verificações documentais nos PRs para `main`.
 - Os testes atuais verificam links locais, PDFs, imagens PNG e informações do README.
@@ -112,7 +112,7 @@ node --test scripts/validar-documentacao.mjs
 > [!IMPORTANT]
 > A validação documental não comprova a execução do mod no jogo.
 
-## 📁 Estrutura do repositório
+## Estrutura do repositório
 
 ```text
 .
@@ -129,7 +129,7 @@ node --test scripts/validar-documentacao.mjs
 └── README.md      # Apresentação do projeto
 ```
 
-## 📖 Documentação
+## Documentação
 
 | Documento | Conteúdo |
 | --- | --- |
@@ -143,7 +143,7 @@ node --test scripts/validar-documentacao.mjs
 
 Os documentos em `docs` também têm versões em PDF.
 
-## 📝 Notas e limitações
+## Notas e limitações
 
 - A combinação final de versões e a compatibilidade em jogo seguem em avaliação.
 - A fonte de IDs, regiões, formas e disponibilidade do jogador precisa ser confirmada.
@@ -161,7 +161,7 @@ Outras pessoas ainda podem abrir PRs em um repositório público. A revisão por
 
 Para consultar contagens por conta, execute `node scripts/contribuicoes.mjs` com o GitHub CLI autenticado. As contagens de commits, PRs, issues e revisões são independentes.
 
-## 👥 Equipe
+## Equipe
 
 <table>
   <tr>
