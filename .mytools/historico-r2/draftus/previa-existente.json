@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "namespace": "battle-motion",
+  "target": {
+    "owner": "PHnsilva",
+    "ownerType": "user",
+    "repositories": [
+      "PHnsilva/BattleMotionLab"
+    ]
+  },
+  "profile": "kanban",
+  "typeMode": "labels",
+  "dependencies": true,
+  "issues": [
+    {
+      "key": "WI-01",
+      "title": "Confirmar versão alvo e recorte de personagens",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "dependsOn": [],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-01 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "area": "Integração",
+      "milestone": "recorte",
+      "number": 14,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-02",
+      "title": "Definir cenas e ataques de referência",
+      "objective": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar.\nPermitir verificar diferentes ataques no cenário de teste.",
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível."
+      ],
+      "dependsOn": [
+        "WI-01"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-02 | requisitos RF-01, RF-04",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "area": "Animações",
+      "milestone": "recorte",
+      "number": 15,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-03",
+      "title": "Investigar formatos e pontos de integração",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.\nIntegrar animações ao estado de combate suportado.",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida.",
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado."
+      ],
+      "dependsOn": [
+        "WI-01"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-03 | requisitos RAS-01, RF-03",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-03 depende de RF-02"
+      ],
+      "area": "Integração",
+      "milestone": "recorte",
+      "number": 16,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-04",
+      "title": "Revisar opções de tecnologia com o responsável",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "dependsOn": [
+        "WI-03"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-04 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "area": "Integração",
+      "milestone": "recorte",
+      "number": 17,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-05",
+      "title": "Preparar animação de referência",
+      "objective": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar.\nRepresentar a preparação, a execução e o retorno de um ataque.",
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "As três fases ficam distinguíveis na animação de referência."
+      ],
+      "dependsOn": [
+        "WI-02",
+        "WI-04"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-05 | requisitos RF-01, RF-02",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-02 depende de RF-01"
+      ],
+      "area": "Animações",
+      "milestone": "integracao",
+      "number": 18,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-06",
+      "title": "Integrar estados visuais do ataque",
+      "objective": "Integrar animações ao estado de combate suportado.\nPreservar o comportamento visual fora do ataque.",
+      "acceptance": [
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "dependsOn": [
+        "WI-05"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-06 | requisitos RF-03, RF-05",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-03 depende de RF-02",
+        "RF-05 depende de RF-03"
+      ],
+      "area": "Integração",
+      "milestone": "integracao",
+      "number": 19,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-07",
+      "title": "Verificar transições visuais",
+      "objective": "Evitar falhas visuais nas transições do recorte escolhido.\nPreservar o comportamento visual fora do ataque.",
+      "acceptance": [
+        "Registrar evidências de transições e falhas observadas.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "dependsOn": [
+        "WI-06",
+        "WI-05"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-07 | requisitos RNF-02, RF-05",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RNF-02 depende de RF-02",
+        "RF-05 depende de RF-03"
+      ],
+      "area": "Animações",
+      "milestone": "validacao",
+      "number": 20,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-08",
+      "title": "Comparar cenários de ataque",
+      "objective": "Permitir verificar diferentes ataques no cenário de teste.\nPreservar regras de combate existentes enquanto a proposta visual for adotada.",
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Conferir que o teste não altera dano nem regras de combate."
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-08 | requisitos RF-04, RG-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "area": "Qualidade",
+      "milestone": "validacao",
+      "number": 21,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-09",
+      "title": "Avaliar compatibilidade no modpack",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-09 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "area": "Qualidade",
+      "milestone": "validacao",
+      "number": 22,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-10",
+      "title": "Medir desempenho do cenário",
+      "objective": "Avaliar o impacto das animações no desempenho do cliente.",
+      "acceptance": [
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável."
+      ],
+      "dependsOn": [
+        "WI-06"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-10 | requisitos RNF-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "area": "Qualidade",
+      "milestone": "validacao",
+      "number": 23,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-11",
+      "title": "Documentar instalação e teste",
+      "objective": "Disponibilizar instruções para instalar e verificar o mod na versão alvo.",
+      "acceptance": [
+        "As instruções identificam versões e dependências efetivamente verificadas."
+      ],
+      "dependsOn": [
+        "WI-09"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-11 | requisitos RF-06",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "area": "Documentação",
+      "milestone": "entrega",
+      "number": 24,
+      "preserveContent": true
+    },
+    {
+      "key": "WI-12",
+      "title": "Revisar evidências e limites da versão",
+      "objective": "Permitir verificar diferentes ataques no cenário de teste.\nAvaliar o impacto das animações no desempenho do cliente.\nManter compatibilidade com a combinação de versões aprovada do modpack.",
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável.",
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "dependsOn": [
+        "WI-07",
+        "WI-08",
+        "WI-10",
+        "WI-11"
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-12 | requisitos RF-04, RNF-01, RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "area": "Qualidade",
+      "milestone": "entrega",
+      "number": 25,
+      "preserveContent": true
+    }
+  ],
+  "areas": [
+    "Animações",
+    "Integração",
+    "Qualidade",
+    "Documentação"
+  ],
+  "views": [
+    "Kanban",
+    "Por funcionalidade",
+    "Backlog"
+  ],
+  "milestones": [
+    {
+      "key": "recorte",
+      "title": "01 · Recorte e viabilidade",
+      "description": "Confirmar versões, cenas e opções de integração."
+    },
+    {
+      "key": "integracao",
+      "title": "02 · Integração visual",
+      "description": "Preparar e integrar a animação de referência."
+    },
+    {
+      "key": "validacao",
+      "title": "03 · Validação",
+      "description": "Verificar transições, compatibilidade e desempenho."
+    },
+    {
+      "key": "entrega",
+      "title": "04 · Entrega",
+      "description": "Documentar a instalação e revisar as evidências."
+    }
+  ]
+}

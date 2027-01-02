@@ -1,0 +1,18 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": ".mytools/nodiagramn/visualizar-ataque.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": ".mytools/nodiagramn/visualizar-ataque.png"
+    },
+    {
+      "kind": "diagram-trace",
+      "path": ".mytools/nodiagramn/visualizar-ataque.trace.json"
+    }
+  ],
+  "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor."
+}

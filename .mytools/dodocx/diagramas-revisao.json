@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../docs/arquitetura/diagramas/diagramas.md",
+    "sha256": "4933bfc153b2951f5f87a3f98e7c8b214c0f0dd2144297d1c12b926a2cff3e93"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

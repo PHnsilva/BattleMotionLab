@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "revision": "r2",
+  "diagram": "activity",
+  "sources": [
+    {
+      "id": "SRC-02",
+      "reference": "Propostas de refinamento da entrevista, sujeitas a revisão",
+      "revision": "r1"
+    }
+  ],
+  "elements": [
+    {
+      "nativeId": "start",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_1",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 1
+    },
+    {
+      "nativeId": "flow_1",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_2",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 2
+    },
+    {
+      "nativeId": "flow_2",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "step_3",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "step": 3
+    },
+    {
+      "nativeId": "flow_3",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "end",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "flow_4",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-05",
+      "question": "Quais ataques e cenas entram na primeira entrega?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-06",
+      "question": "Qual limite de desempenho será aceito e em qual ambiente?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-07",
+      "question": "Haverá suporte a multiplayer e como será distribuído o mod?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    }
+  ],
+  "notes": [
+    "Passos em sequência linear. Decisões e exceções exigem confirmação do autor."
+  ],
+  "passageSha256": "e70aabf3a3fc618e9fc606f65828d0835025a7e88de5eefd452e711888e37a90",
+  "nativeSha256": "67aee6033a41d967825c8ebe4d0a6f17608d60e3da86cb38821d047b50b0528a",
+  "title": "Medir desempenho",
+  "image": {
+    "path": "medir-desempenho.png",
+    "sha256": "bb76f6fa26b85668089670901a9d7834fa70338bbc06df99b4c55d7f1dfb9d20"
+  }
+}

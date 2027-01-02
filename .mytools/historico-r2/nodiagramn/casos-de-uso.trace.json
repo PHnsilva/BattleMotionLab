@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "project": {
+    "id": "battle-motion",
+    "name": "BattleMotionLab"
+  },
+  "revision": "r2",
+  "diagram": "usecase",
+  "sources": [
+    {
+      "id": "SRC-02",
+      "reference": "Propostas de refinamento da entrevista, sujeitas a revisão",
+      "revision": "r1"
+    }
+  ],
+  "elements": [
+    {
+      "nativeId": "UC-01",
+      "useCaseIds": [
+        "UC-01"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-02",
+      "useCaseIds": [
+        "UC-02"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-05",
+        "RNF-02"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-03",
+      "useCaseIds": [
+        "UC-03"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-04"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-04",
+      "useCaseIds": [
+        "UC-04"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RAS-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-05",
+      "useCaseIds": [
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "UC-06",
+      "useCaseIds": [
+        "UC-06"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "actor_93ff8e69892ebea9471e",
+      "useCaseIds": [
+        "UC-01",
+        "UC-06"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03",
+        "RF-06"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    },
+    {
+      "nativeId": "actor_4f5d4b8e58b49599a189",
+      "useCaseIds": [
+        "UC-02",
+        "UC-03",
+        "UC-04",
+        "UC-05"
+      ],
+      "architectureIds": [],
+      "requirementIds": [
+        "RF-05",
+        "RNF-02",
+        "RF-04",
+        "RAS-01",
+        "RNF-01"
+      ],
+      "sourceIds": [
+        "SRC-02"
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "id": "Q-01",
+      "question": "Quais personagens entram no primeiro recorte?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-02",
+      "question": "Qual versão e carregador serão usados?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-03",
+      "question": "Que tecnologias devem ser adotadas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-04",
+      "question": "Quais decisões seguem abertas?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-05",
+      "question": "Quais ataques e cenas entram na primeira entrega?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-06",
+      "question": "Qual limite de desempenho será aceito e em qual ambiente?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    },
+    {
+      "id": "Q-07",
+      "question": "Haverá suporte a multiplayer e como será distribuído o mod?",
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "sharesSourceWithSelection": true
+    }
+  ],
+  "notes": [
+    "Limite pelo nome do projeto e associações pelo ator explícito de cada caso. Include/extend exigem contexto explícito."
+  ],
+  "passageSha256": "e70aabf3a3fc618e9fc606f65828d0835025a7e88de5eefd452e711888e37a90",
+  "nativeSha256": "47d909c3f39162aef7f9aa024e9f214e020aadad892ec85ee401c3d3623e5a55",
+  "title": "BattleMotionLab",
+  "image": {
+    "path": "casos-de-uso.png",
+    "sha256": "d76ad26aa7745f714c8ca812eba27798663944d7be43a957f67cd2e563a5bec2"
+  }
+}

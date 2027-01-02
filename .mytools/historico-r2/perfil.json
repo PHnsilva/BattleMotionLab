@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "selected": "extensao-jogo",
+  "rule": "type:mod-de-jogo",
+  "mode": "auto",
+  "criteria": {
+    "type": "mod-de-jogo",
+    "documentationNeeds": [
+      "escopo",
+      "requisitos",
+      "casos-de-uso",
+      "arquitetura",
+      "diagramas",
+      "planejamento",
+      "fluxos-de-interface"
+    ]
+  },
+  "reason": "Regra exata para o tipo de projeto.",
+  "syncTargets": {
+    "diagrams": [
+      "README.md",
+      "docs/arquitetura/arquitetura-da-extensao.md",
+      "docs/arquitetura/diagramas/diagramas.md"
+    ],
+    "planning": [
+      "README.md",
+      "docs/planejamento/plano-de-entregas.md"
+    ]
+  },
+  "warnings": [
+    {
+      "code": "diagram_artifacts_missing",
+      "need": "diagramas"
+    }
+  ]
+}

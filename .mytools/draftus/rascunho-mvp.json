@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "namespace": "coliseu-mvp",
+  "target": {
+    "owner": "PHnsilva",
+    "ownerType": "user",
+    "repositories": [
+      "PHnsilva/ArceusLab-Coliseu"
+    ]
+  },
+  "profile": "kanban",
+  "typeMode": "labels",
+  "dependencies": true,
+  "issues": [
+    {
+      "key": "MVP-01",
+      "title": "Inventariar efeitos e recursos existentes",
+      "objective": "Identificar o que pode ser reaproveitado e o que precisa de refinamento.",
+      "acceptance": [
+        "Registrar versões, fontes, permissões e cenas disponíveis.",
+        "Separar efeitos de campo, movimentos e poses."
+      ],
+      "dependsOn": [],
+      "refs": [
+        "RF-01",
+        "RF-02",
+        "RAS-01"
+      ],
+      "area": "Investigação"
+    },
+    {
+      "key": "MVP-02",
+      "title": "Refinar efeitos de campo selecionados",
+      "objective": "Revisar os ambientes e transições dos efeitos do recorte.",
+      "acceptance": [
+        "Registrar cenas de referência e resultados de entrada, permanência e saída.",
+        "Verificar os efeitos na combinação alvo."
+      ],
+      "dependsOn": [
+        "MVP-01"
+      ],
+      "refs": [
+        "RF-01",
+        "RF-02",
+        "RNF-02"
+      ],
+      "area": "Efeitos"
+    },
+    {
+      "key": "MVP-03",
+      "title": "Validar dados do catálogo",
+      "objective": "Mapear IDs, regiões, formas e disponibilidade do jogador.",
+      "acceptance": [
+        "Confirmar a fonte local e a ordenação por ID.",
+        "Documentar o significado e os limites da disponibilidade."
+      ],
+      "dependsOn": [
+        "MVP-01"
+      ],
+      "refs": [
+        "RF-04",
+        "RF-07"
+      ],
+      "area": "Catálogo"
+    },
+    {
+      "key": "MVP-04",
+      "title": "Integrar catálogo à Pokédex",
+      "objective": "Permitir navegar por região e selecionar Pokémon.",
+      "acceptance": [
+        "Abrir o catálogo pelo botão da Pokédex.",
+        "Expandir o detalhe do Pokémon e permitir voltar à lista."
+      ],
+      "dependsOn": [
+        "MVP-03"
+      ],
+      "refs": [
+        "RF-03",
+        "RF-04",
+        "RF-05",
+        "RNF-01"
+      ],
+      "area": "Catálogo"
+    },
+    {
+      "key": "MVP-05",
+      "title": "Demonstrar animações existentes nos cards",
+      "objective": "Associar os recursos verificados ao Pokémon selecionado.",
+      "acceptance": [
+        "Mapear as animações disponíveis por Pokémon, forma e movimento ou pose.",
+        "Demonstrar os recursos verificados nos cards e identificar indisponibilidades."
+      ],
+      "dependsOn": [
+        "MVP-04"
+      ],
+      "refs": [
+        "RF-06",
+        "RG-02"
+      ],
+      "area": "Animações"
+    },
+    {
+      "key": "MVP-06",
+      "title": "Validar a entrega no jogo",
+      "objective": "Registrar os resultados de navegação, efeitos e desempenho.",
+      "acceptance": [
+        "Registrar versões, cenas, resultados e falhas.",
+        "Verificar os critérios de aceite definidos com Pedro."
+      ],
+      "dependsOn": [
+        "MVP-02",
+        "MVP-05"
+      ],
+      "refs": [
+        "RNF-01",
+        "RNF-02",
+        "RAS-01"
+      ],
+      "area": "Validação"
+    }
+  ]
+}

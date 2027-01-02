@@ -1,0 +1,608 @@
+{
+  "version": 1,
+  "namespace": "battle-motion",
+  "target": {
+    "owner": "PHnsilva",
+    "ownerType": "user",
+    "repositories": [
+      "PHnsilva/BattleMotionLab"
+    ],
+    "projectTitle": "battle-motion"
+  },
+  "profile": "kanban",
+  "typeMode": "labels",
+  "flow": {
+    "activeStatuses": [
+      "In progress"
+    ],
+    "doneStatuses": [
+      "Done"
+    ]
+  },
+  "dependencies": true,
+  "milestones": [
+    {
+      "key": "recorte",
+      "title": "01 · Recorte e viabilidade",
+      "repositories": [
+        "PHnsilva/BattleMotionLab"
+      ],
+      "description": "Confirmar versões, cenas e opções de integração."
+    },
+    {
+      "key": "integracao",
+      "title": "02 · Integração visual",
+      "repositories": [
+        "PHnsilva/BattleMotionLab"
+      ],
+      "description": "Preparar e integrar a animação de referência."
+    },
+    {
+      "key": "validacao",
+      "title": "03 · Validação",
+      "repositories": [
+        "PHnsilva/BattleMotionLab"
+      ],
+      "description": "Verificar transições, compatibilidade e desempenho."
+    },
+    {
+      "key": "entrega",
+      "title": "04 · Entrega",
+      "repositories": [
+        "PHnsilva/BattleMotionLab"
+      ],
+      "description": "Documentar a instalação e revisar as evidências."
+    }
+  ],
+  "fieldNames": {
+    "Status": "Status",
+    "Priority": "Priority",
+    "Tamanho": "Tamanho",
+    "Funcionalidade": "Funcionalidade",
+    "Sprint": "Sprint",
+    "Peso": "Peso",
+    "Início planejado": "Início planejado",
+    "Entrega planejada": "Entrega planejada"
+  },
+  "defaults": {
+    "type": "Task",
+    "priority": "Medium",
+    "size": "M"
+  },
+  "rules": {
+    "typeByKind": {
+      "feature": "Feature",
+      "bug": "Bug",
+      "task": "Task",
+      "test": "Task",
+      "docs": "Task"
+    },
+    "priorityByImpact": {
+      "critical": "Urgent",
+      "high": "High",
+      "normal": "Medium",
+      "low": "Low"
+    },
+    "sizeByEffort": {
+      "small": "S",
+      "medium": "M",
+      "large": "L"
+    }
+  },
+  "calendar": [],
+  "fields": [
+    {
+      "name": "Status",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Backlog",
+        "Ready",
+        "In progress",
+        "In review",
+        "Done"
+      ]
+    },
+    {
+      "name": "Priority",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Urgent",
+        "High",
+        "Medium",
+        "Low"
+      ]
+    },
+    {
+      "name": "Tamanho",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "name": "Funcionalidade",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        "Animações",
+        "Integração",
+        "Qualidade",
+        "Documentação"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "name": "Kanban",
+      "preset": "Kanban",
+      "layout": "BOARD_LAYOUT",
+      "filter": "is:open",
+      "columns": "Status",
+      "visible": [
+        "Title",
+        "Status",
+        "Labels",
+        "Priority",
+        "Tamanho",
+        "Funcionalidade"
+      ]
+    },
+    {
+      "name": "Por funcionalidade",
+      "preset": "Por funcionalidade",
+      "layout": "TABLE_LAYOUT",
+      "group": "Funcionalidade",
+      "visible": [
+        "Title",
+        "Status",
+        "Labels",
+        "Priority",
+        "Tamanho"
+      ]
+    },
+    {
+      "name": "Backlog",
+      "preset": "Backlog",
+      "layout": "TABLE_LAYOUT",
+      "visible": [
+        "Title",
+        "Status",
+        "Labels",
+        "Priority",
+        "Tamanho",
+        "Funcionalidade"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "key": "WI-01",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Confirmar versão alvo e recorte de personagens",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Integração",
+      "sprint": null,
+      "dependsOn": [],
+      "tasks": [],
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-01 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 14,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "recorte",
+      "order": 0
+    },
+    {
+      "key": "WI-02",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Definir cenas e ataques de referência",
+      "objective": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar.\nPermitir verificar diferentes ataques no cenário de teste.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Animações",
+      "sprint": null,
+      "dependsOn": [
+        "WI-01"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-02 | requisitos RF-01, RF-04",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 15,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "recorte",
+      "order": 1
+    },
+    {
+      "key": "WI-03",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Investigar formatos e pontos de integração",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.\nIntegrar animações ao estado de combate suportado.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Integração",
+      "sprint": null,
+      "dependsOn": [
+        "WI-01"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida.",
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-03 | requisitos RAS-01, RF-03",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-03 depende de RF-02"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 16,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "recorte",
+      "order": 2
+    },
+    {
+      "key": "WI-04",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Revisar opções de tecnologia com o responsável",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Integração",
+      "sprint": null,
+      "dependsOn": [
+        "WI-03"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-04 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 17,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "recorte",
+      "order": 3
+    },
+    {
+      "key": "WI-05",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Preparar animação de referência",
+      "objective": "Melhorar a apresentação visual dos ataques no recorte de personagens a confirmar.\nRepresentar a preparação, a execução e o retorno de um ataque.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Animações",
+      "sprint": null,
+      "dependsOn": [
+        "WI-02",
+        "WI-04"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Comparar o ataque escolhido antes e depois em uma cena reproduzível.",
+        "As três fases ficam distinguíveis na animação de referência."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-05 | requisitos RF-01, RF-02",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-02 depende de RF-01"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 18,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "integracao",
+      "order": 4
+    },
+    {
+      "key": "WI-06",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Integrar estados visuais do ataque",
+      "objective": "Integrar animações ao estado de combate suportado.\nPreservar o comportamento visual fora do ataque.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Integração",
+      "sprint": null,
+      "dependsOn": [
+        "WI-05"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "A animação inicia e termina nos eventos definidos para o recorte aprovado.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-06 | requisitos RF-03, RF-05",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-03 depende de RF-02",
+        "RF-05 depende de RF-03"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 19,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "integracao",
+      "order": 5
+    },
+    {
+      "key": "WI-07",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Verificar transições visuais",
+      "objective": "Evitar falhas visuais nas transições do recorte escolhido.\nPreservar o comportamento visual fora do ataque.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Animações",
+      "sprint": null,
+      "dependsOn": [
+        "WI-06",
+        "WI-05"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Registrar evidências de transições e falhas observadas.",
+        "Após o ataque o personagem retorna ao estado visual esperado."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-07 | requisitos RNF-02, RF-05",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RNF-02 depende de RF-02",
+        "RF-05 depende de RF-03"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 20,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "validacao",
+      "order": 6
+    },
+    {
+      "key": "WI-08",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Comparar cenários de ataque",
+      "objective": "Permitir verificar diferentes ataques no cenário de teste.\nPreservar regras de combate existentes enquanto a proposta visual for adotada.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Qualidade",
+      "sprint": null,
+      "dependsOn": [
+        "WI-06"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Conferir que o teste não altera dano nem regras de combate."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-08 | requisitos RF-04, RG-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 21,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "validacao",
+      "order": 7
+    },
+    {
+      "key": "WI-09",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Avaliar compatibilidade no modpack",
+      "objective": "Manter compatibilidade com a combinação de versões aprovada do modpack.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Qualidade",
+      "sprint": null,
+      "dependsOn": [
+        "WI-06"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-09 | requisitos RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 22,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "validacao",
+      "order": 8
+    },
+    {
+      "key": "WI-10",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Medir desempenho do cenário",
+      "objective": "Avaliar o impacto das animações no desempenho do cliente.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Qualidade",
+      "sprint": null,
+      "dependsOn": [
+        "WI-06"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-10 | requisitos RNF-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 23,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "validacao",
+      "order": 9
+    },
+    {
+      "key": "WI-11",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Documentar instalação e teste",
+      "objective": "Disponibilizar instruções para instalar e verificar o mod na versão alvo.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Documentação",
+      "sprint": null,
+      "dependsOn": [
+        "WI-09"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "As instruções identificam versões e dependências efetivamente verificadas."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-11 | requisitos RF-06",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 24,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "entrega",
+      "order": 10
+    },
+    {
+      "key": "WI-12",
+      "repo": "PHnsilva/BattleMotionLab",
+      "title": "Revisar evidências e limites da versão",
+      "objective": "Permitir verificar diferentes ataques no cenário de teste.\nAvaliar o impacto das animações no desempenho do cliente.\nManter compatibilidade com a combinação de versões aprovada do modpack.",
+      "type": "Task",
+      "typeLabel": "type:task",
+      "priority": "Medium",
+      "size": "M",
+      "area": "Qualidade",
+      "sprint": null,
+      "dependsOn": [
+        "WI-07",
+        "WI-08",
+        "WI-10",
+        "WI-11"
+      ],
+      "tasks": [],
+      "acceptance": [
+        "Cada ataque selecionado possui uma cena ou procedimento reproduzível.",
+        "Registrar medições comparáveis e definir o limite de aceite com o responsável.",
+        "Executar a verificação em uma instância de teste da combinação escolhida."
+      ],
+      "refs": [
+        "MyTools battle-motion | revisão r2 | passagem.json",
+        "Item WI-12 | requisitos RF-04, RNF-01, RAS-01",
+        "SRC-02 | Proposta de refinamento da entrevista, sujeita a revisão",
+        "RF-04 depende de RF-03"
+      ],
+      "labels": [
+        "type:task"
+      ],
+      "number": 25,
+      "preserveContent": true,
+      "planning": {},
+      "milestone": "entrega",
+      "order": 11
+    }
+  ],
+  "ordered": [
+    "WI-01",
+    "WI-02",
+    "WI-03",
+    "WI-04",
+    "WI-05",
+    "WI-06",
+    "WI-07",
+    "WI-08",
+    "WI-09",
+    "WI-10",
+    "WI-11",
+    "WI-12"
+  ],
+  "warnings": [],
+  "limitations": [
+    "Tipos nativos existentes são reutilizados; o modo por rótulos type:* dispensa tipos globais e exibe Labels nas views.",
+    "Milestones são criados ou reutilizados por repositório e associados às issues declaradas; a API não define os marcadores do Roadmap.",
+    "Roadmap recebe campos de data quando selecionado. Datas não são inferidas; um template configurado preserva sua seleção de datas, marcadores e workflows.",
+    "Workflows internos não são criados/editados por esta versão; projetos copiados preservam workflows configurados, exceto auto-add.",
+    "Métricas de fluxo são consultadas somente quando solicitadas e retornam um resumo compacto; não são geradas em cada organização.",
+    "Relação de bloqueio representa dependência e não impede tecnicamente iniciar ou fechar uma issue."
+  ],
+  "digest": "957ad518fc348892d9e94a74e6df1e8493ddc1429c66893fc67d0ff943109c7e"
+}

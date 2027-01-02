@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "passage": {
+    "project": {
+      "id": "battle-motion",
+      "name": "BattleMotionLab"
+    },
+    "revision": "r2"
+  },
+  "catalogVersion": "40737aa5e7ff9126ad73eec65394628252e0438bc824d64944bf0aae84d52903",
+  "suggestions": [
+    {
+      "capability": "game-animation",
+      "matches": [
+        {
+          "id": null,
+          "kind": "scope",
+          "sourceIds": [
+            "SRC-01"
+          ],
+          "terms": [
+            "animações"
+          ]
+        },
+        {
+          "id": "RF-03",
+          "kind": "RF",
+          "sourceIds": [
+            "SRC-02"
+          ],
+          "terms": [
+            "animações"
+          ]
+        },
+        {
+          "id": "RNF-01",
+          "kind": "RNF",
+          "sourceIds": [
+            "SRC-02"
+          ],
+          "terms": [
+            "animações"
+          ]
+        },
+        {
+          "id": "ADR-01",
+          "kind": "architecture",
+          "status": "proposed",
+          "sourceIds": [
+            "SRC-02"
+          ],
+          "terms": [
+            "animação"
+          ]
+        },
+        {
+          "id": "AR-01",
+          "kind": "architecture",
+          "status": "proposed",
+          "sourceIds": [
+            "SRC-02"
+          ],
+          "terms": [
+            "animações"
+          ]
+        }
+      ],
+      "contextTerms": [
+        "minecraft"
+      ],
+      "question": "Autoria e biblioteca de execução têm funções distintas. Confirmar consumidor, formato e versão.",
+      "candidates": [
+        {
+          "id": "blockbench",
+          "name": "Blockbench",
+          "iconKey": "blockbench",
+          "category": "engenharia-de-jogos",
+          "technologyKind": "authoring-tool",
+          "whenToConsider": "Quando artistas precisam produzir modelos com cubos ou malhas e editar texturas e movimentos.",
+          "tradeoffs": "Formatos e exportadores dependem do projeto e dos plugins. Verifique ossos, pivôs, canais e licença de cada plugin.",
+          "costModel": "A licença indicada permite uso sob suas condições. Avalie separadamente hardware, plugins, ativos, distribuição, suporte e operação. Não há estimativa de custo neste catálogo.",
+          "docsUrl": "https://blockbench.net/wiki/blockbench/formats/",
+          "pricingUrl": null,
+          "licenseUrl": "https://github.com/JannisX11/blockbench/blob/master/LICENSE.MD",
+          "compatibility": "Possui formatos de projeto e exportação específicos. Valide a exportação com o consumidor e a versão do plugin."
+        },
+        {
+          "id": "blender",
+          "name": "Blender",
+          "iconKey": "blender",
+          "category": "engenharia-de-jogos",
+          "technologyKind": "authoring-tool",
+          "whenToConsider": "Quando a produção precisa de malhas, esqueletos e animações em um fluxo 3D de uso geral.",
+          "tradeoffs": "Formatos de troca podem perder recursos do arquivo nativo. Confira exportador, eixos, escala, ossos e clipes no destino.",
+          "costModel": "A licença indicada permite uso sob suas condições. Avalie separadamente hardware, plugins, ativos, distribuição, suporte e operação. Não há estimativa de custo neste catálogo.",
+          "docsUrl": "https://docs.blender.org/manual/en/latest/",
+          "pricingUrl": null,
+          "licenseUrl": "https://www.blender.org/about/license/",
+          "compatibility": "Exportação glTF disponível. A importação de .blend por alguns motores pode exigir Blender instalado."
+        },
+        {
+          "id": "geckolib",
+          "name": "GeckoLib",
+          "iconKey": "game-symbol-animation",
+          "category": "engenharia-de-jogos",
+          "technologyKind": "animation-library",
+          "whenToConsider": "Quando o mod precisa de animações por quadros-chave, controladores ou eventos em modelos suportados.",
+          "tradeoffs": "A integração depende da versão da biblioteca, do jogo e do carregador. Formatos semelhantes não garantem compatibilidade com outros sistemas de poses.",
+          "costModel": "A licença indicada permite uso sob suas condições. Avalie separadamente hardware, plugins, ativos, distribuição, suporte e operação. Não há estimativa de custo neste catálogo.",
+          "docsUrl": "https://wiki.geckolib.com/",
+          "pricingUrl": null,
+          "licenseUrl": "https://github.com/bernie-g/geckolib/blob/main/LICENSE",
+          "compatibility": "Há distribuições para diferentes loaders. Consulte a matriz da wiki e valide a combinação exata de versões."
+        }
+      ],
+      "omittedCandidates": 0
+    }
+  ],
+  "unmatchedRequirementIds": [
+    "RF-01",
+    "RF-02",
+    "RF-04",
+    "RF-05",
+    "RF-06",
+    "RNF-02",
+    "RAS-01",
+    "RG-01"
+  ],
+  "limitation": "Correspondência lexical limitada. Menções podem ser negativas ou hipotéticas. Confirme o significado, versões, restrições, custos e fontes. Candidatos são opções, sem escolha aprovada."
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "diagrams",
+  "outputs": [
+    {
+      "kind": "diagram-source",
+      "path": ".mytools/nodiagramn/casos-de-uso.json"
+    },
+    {
+      "kind": "diagram-image",
+      "path": ".mytools/nodiagramn/casos-de-uso.png"
+    },
+    {
+      "kind": "diagram-trace",
+      "path": ".mytools/nodiagramn/casos-de-uso.trace.json"
+    }
+  ],
+  "validation": "Modelo validado pela CLI e PNG gerado localmente. Fatos, evidências e leitura visual exigem revisão do autor."
+}

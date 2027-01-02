@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "source": {
+    "path": "../docs/produto/escopo-da-extensao.md",
+    "sha256": "bc2973fc1c0c06ac158b8d3a79aa28b670626c617922a21f7fdc62f99336879d"
+  },
+  "findings": [],
+  "limitations": [
+    "Verificação estrutural de Markdown. A correção dos fatos e a qualidade semântica exigem revisão humana ou do agente."
+  ]
+}

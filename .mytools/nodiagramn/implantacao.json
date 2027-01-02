@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "title": "ArceusLab - Coliseu · implantação global",
+  "environment": "Minecraft Fabric · ambiente proposto",
+  "direction": "horizontal",
+  "summary": "Visão de execução proposta. O servidor dedicado é opcional. Em jogo local, o servidor integrado executa no computador do jogador.",
+  "nodes": [
+    {
+      "id": "pc",
+      "name": "PC do jogador",
+      "status": "proposto"
+    },
+    {
+      "id": "host",
+      "name": "Servidor dedicado opcional",
+      "status": "proposto"
+    }
+  ],
+  "instances": [
+    {
+      "id": "cliente",
+      "parent": "pc",
+      "kind": "container",
+      "name": "Minecraft cliente",
+      "technology": "Java 21 · Fabric Loader · Fabric API · Cobblemon",
+      "responsibility": "Executa o jogo e a Pokédex.",
+      "status": "proposto"
+    },
+    {
+      "id": "modcliente",
+      "parent": "pc",
+      "kind": "system",
+      "name": "ArceusLab - Coliseu · cliente",
+      "technology": "Mod Fabric · Java",
+      "responsibility": "Apresenta efeitos e catálogo de animações.",
+      "status": "proposto"
+    },
+    {
+      "id": "servidor",
+      "parent": "host",
+      "kind": "container",
+      "name": "Minecraft servidor",
+      "technology": "Java 21 · Fabric Loader · Fabric API · Cobblemon",
+      "responsibility": "Executa a lógica de jogo no cenário dedicado.",
+      "status": "proposto"
+    },
+    {
+      "id": "modservidor",
+      "parent": "host",
+      "kind": "system",
+      "name": "ArceusLab - Coliseu · servidor",
+      "technology": "Mod Fabric · Java",
+      "responsibility": "Integra eventos de combate quando necessário.",
+      "status": "proposto"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "modcliente",
+      "to": "cliente",
+      "label": "Carregado no processo cliente"
+    },
+    {
+      "from": "modservidor",
+      "to": "servidor",
+      "label": "Carregado no processo servidor"
+    },
+    {
+      "from": "cliente",
+      "to": "servidor",
+      "label": "Conexão de jogo no modo dedicado"
+    }
+  ]
+}
