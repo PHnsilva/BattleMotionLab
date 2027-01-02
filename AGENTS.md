@@ -7,7 +7,7 @@ Pedro é o líder técnico, organiza as demandas e revisa as alterações. Gabri
 ## Controle de alterações
 
 - Nunca altere ou envie diretamente para main.
-- Pedro envia branches e abre pull requests após verificar e validar o conteúdo. Outra pessoa só pode fazê-lo com autorização explícita de Pedro para um PR específico.
+- Somente Pedro envia branches ao repositório, abre PRs e autoriza a integração na main após revisar e validar o conteúdo. O GitHub pode receber PRs externos, mas apenas Pedro pode integrá-los.
 - Não faça push, abra ou atualize PRs, faça merge, publique versões ou altere configurações remotas sem instrução explícita de Pedro.
 - Trabalhe em uma branch local própria. Preserve alterações existentes e não reescreva o histórico compartilhado.
 - Antes de concluir, execute a validação pertinente e informe os resultados e as pendências.

@@ -62,18 +62,18 @@ Para validar a documentação, use Node.js 24 ou superior.
 node --test scripts/validar-documentacao.mjs
 ```
 
-Os PRs para `main` executam a validação documental. A compilação e os testes do mod serão definidos quando houver código e ambiente alvo. Pedro organiza as demandas e revisa as mudanças. O envio de branches e a abertura de PRs são feitos por Pedro ou com sua autorização explícita para um PR específico. Consulte [AGENTS.md](AGENTS.md).
+Os PRs para `main` executam a validação documental. A compilação e os testes do mod serão definidos quando houver código e ambiente alvo. Somente Pedro envia branches ao repositório e abre PRs, após revisar as mudanças. Consulte [AGENTS.md](AGENTS.md).
 
-A proteção de `main` exige revisão, resolução de conversas e a verificação **Validar documentação**. CODEOWNERS indica Pedro para a revisão técnica. A conta administradora pode contornar a proteção no GitHub. A equipe proíbe alterações diretas à `main`.
+A proteção de `main` exige PR, conversas resolvidas e a verificação **Validar documentação**. Somente a conta [@PHnsilva](https://github.com/PHnsilva) pode integrar PRs. A revisão técnica usa CODEOWNERS quando presente na branch principal. A conta de Pedro está dispensada da exigência de aprovação ao integrar um PR, inclusive o próprio. O GitHub não permite aprovar o próprio PR. O CI continua obrigatório e o envio direto à `main` é bloqueado. Em um repositório público, outras pessoas ainda podem abrir PRs.
 
 ## Equipe
 
 <table>
   <tr>
-    <td align="center" width="160"><a href="https://github.com/PHnsilva"><img src="https://github.com/PHnsilva.png?size=120" width="96" height="96" alt="Perfil de Pedro"></a><br><strong>Pedro</strong><br>Líder técnico · Tech Lead</td>
-    <td align="center" width="160"><a href="https://github.com/GabrielJSV"><img src="https://github.com/GabrielJSV.png?size=120" width="96" height="96" alt="Avatar de Gabriel Jorge"></a><br><strong>Gabriel Jorge</strong><br>Responsável pelo projeto e idealizador</td>
-    <td align="center" width="160"><a href="https://github.com/GpNonato"><img src="https://github.com/GpNonato.png?size=120" width="96" height="96" alt="Avatar de Gabriel"></a><br><strong>Gabriel</strong><br>Desenvolvedor</td>
-    <td align="center" width="160"><strong>Antônio</strong><br>Desenvolvedor<br>Foto e conta GitHub pendentes</td>
+    <td align="center" width="160"><a href="https://github.com/PHnsilva"><img src="https://github.com/PHnsilva.png?size=120" width="96" height="96" alt="Perfil de Pedro"></a><br><strong>Pedro</strong><br><a href="https://github.com/PHnsilva">@PHnsilva</a><br>Líder técnico · Tech Lead</td>
+    <td align="center" width="160"><a href="https://github.com/GabrielJSV"><img src="https://github.com/GabrielJSV.png?size=120" width="96" height="96" alt="Avatar de Gabriel Jorge"></a><br><strong>Gabriel Jorge</strong><br><a href="https://github.com/GabrielJSV">@GabrielJSV</a><br>Responsável pelo projeto e idealizador</td>
+    <td align="center" width="160"><a href="https://github.com/GpNonato"><img src="https://github.com/GpNonato.png?size=120" width="96" height="96" alt="Avatar de Gabriel"></a><br><strong>Gabriel</strong><br><a href="https://github.com/GpNonato">@GpNonato</a><br>Desenvolvedor</td>
+    <td align="center" width="160"><strong>Antônio</strong><br>GitHub pendente<br>Desenvolvedor</td>
   </tr>
 </table>
 

@@ -42,5 +42,12 @@ test('diagramas publicados são PNG válidos', () => {
 test('README declara revisão e limites de publicação', () => {
   const content = readFileSync(resolve(root, 'README.md'), 'utf8');
   assert.match(content, /líder técnico/i);
-  assert.match(content, /autorização explícita/i);
+  assert.match(content, /Somente Pedro envia branches/i);
+});
+
+test('cartões da equipe incluem links GitHub', () => {
+  const content = readFileSync(resolve(root, 'README.md'), 'utf8');
+  for (const account of ['PHnsilva', 'GabrielJSV', 'GpNonato']) {
+    assert.ok(content.includes('href="https://github.com/' + account + '">@' + account + '</a>'));
+  }
 });
