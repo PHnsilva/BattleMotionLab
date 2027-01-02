@@ -2,6 +2,12 @@
 
 Os diagramas representam o comportamento proposto. A implementação e as fontes de dados ainda precisam ser verificadas.
 
+## Implantação global
+
+Visão proposta da execução no computador do jogador e no servidor dedicado opcional. Em jogo local, o servidor integrado executa no computador do jogador. A integração e a sincronização ainda precisam de validação.
+
+![Implantação global proposta](implantacao.png)
+
 ## Casos de uso
 
 O jogador observa efeitos de campo e consulta o catálogo pela Pokédex.

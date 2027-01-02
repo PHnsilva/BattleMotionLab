@@ -4,6 +4,31 @@
 
 Fabric é a plataforma indicada para o projeto. A combinação exata de Minecraft, Cobblemon, Cobbleverse e dependências precisa de confirmação. Há material de efeitos preparado para avaliação. A execução e a compatibilidade no jogo ainda precisam ser verificadas.
 
+## Tecnologias e ambiente de execução
+
+A implantação proposta usa o ambiente do próprio jogo. Em partida local, cliente e servidor integrado executam no computador do jogador. Em multiplayer, o servidor dedicado é um ambiente opcional. A necessidade de instalar o mod no servidor e os eventos a sincronizar dependem da validação de cada efeito.
+
+| Tecnologia | Uso e justificativa | Situação |
+| --- | --- | --- |
+| Minecraft Java e Fabric Loader | Executam o jogo e carregam o mod na plataforma escolhida. | Alvo definido |
+| Cobbleverse e Cobblemon | O modpack é o ambiente alvo. Cobblemon oferece a Pokédex e o contexto de combate a integrar. | Alvo definido |
+| Java 21 e Fabric API | Java atende à base Minecraft 1.21.1 em avaliação. Fabric API oferece pontos de integração com o jogo. | Base proposta |
+| Mixin | Permite integrar pontos específicos do jogo quando as APIs disponíveis não cobrirem a necessidade. | Avaliar cada integração |
+| JSON, texturas e partículas | Representam metadados e recursos visuais carregados pelo jogo. | Base proposta |
+| Gradle e Fabric Loom | Organizam a compilação, os mapeamentos e o empacotamento do mod. | Build proposto |
+
+A referência indica Minecraft 1.21.1 e Cobblemon 1.8.4. A combinação final de versões, os mapeamentos, os pontos de extensão e a eventual dependência de Mega Showdown precisam ser confirmados. Gradle e Loom são ferramentas de desenvolvimento e não serviços de produção.
+
+Fontes técnicas [Fabric Loom](https://docs.fabricmc.net/develop/loom/) · [Java 21 no Minecraft](https://fabricmc.net/2024/04/19/1205.html) · [Cobblemon](https://wiki.cobblemon.com/index.php/Guides/Installation) · [Recursos do Cobblemon](https://wiki.cobblemon.com/index.php?title=Tutorials/Creating_A_Custom_Pokemon).
+
+## Implantação global
+
+O [diagrama de implantação](diagramas/implantacao.png) apresenta as instâncias propostas no cliente e no servidor dedicado opcional. O servidor integrado permanece no computador do jogador. As setas representam relações de carregamento e conexão do jogo. A topologia deve ser validada com os pontos de integração escolhidos.
+
+## Referência de organização
+
+A estrutura documental foi revisada com o [Triangulum na revisão 42a9c8d7d11754849c920fd345a48081895795e5](https://github.com/PHnsilva/Triangulum/tree/42a9c8d7d11754849c920fd345a48081895795e5), usando as orientações de arquitetura e diagramas aplicáveis a um mod.
+
 ## Responsabilidades propostas
 
 - **Efeitos de campo** · Relacionar os eventos de combate às animações, ambientes e transições selecionados.

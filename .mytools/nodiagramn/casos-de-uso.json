@@ -1,8 +1,8 @@
 {
   "version": 1,
   "diagram": "usecase",
-  "title": "Coliseu Monstral · MVP",
-  "system": "Coliseu Monstral",
+  "title": "Arceus Kolossaio · MVP",
+  "system": "Arceus Kolossaio",
   "actors": [
     {
       "id": "jogador",

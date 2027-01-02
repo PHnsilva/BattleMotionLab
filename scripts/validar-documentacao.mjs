@@ -33,7 +33,7 @@ test('documentos de docs têm PDF correspondente', () => {
 });
 
 test('diagramas publicados são PNG válidos', () => {
-  for (const name of ['casos-de-uso', 'catalogo-pokedex', 'efeitos-de-campo']) {
+  for (const name of ['casos-de-uso', 'catalogo-pokedex', 'efeitos-de-campo', 'implantacao']) {
     const file = resolve(root, 'docs/arquitetura/diagramas', name + '.png');
     assert.equal(readFileSync(file).subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
   }

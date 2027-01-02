@@ -1,48 +1,60 @@
-# Coliseu Monstral
+# Arceus Kolossaio
 
-**Nome de trabalho** · Coliseu Monstral é a proposta para o projeto. BattleMotionLab permanece como nome do repositório até a decisão da equipe.
+**Mod proposto para Minecraft Java com Fabric e Cobbleverse.**
 
-Mod proposto para o Cobbleverse em Minecraft Fabric. O MVP refina os efeitos visuais de campo e acrescenta à Pokédex um catálogo interativo que demonstra animações disponíveis.
+Arceus Kolossaio combina Arceus com *Kolossaio*, transliteração de [«Κολοσσαίο»](https://www.colosseodiroma.it/gr), o nome grego moderno do Coliseu. O nome é uma proposta de trabalho. O repositório continua registrado como BattleMotionLab.
 
-## Estado do projeto
+O objetivo é refinar os efeitos visuais de campo nas batalhas e permitir que o jogador veja animações existentes em um catálogo integrado à Pokédex.
 
-Há material de referência com efeitos de combate já preparados. A equipe precisa revisar as cenas e validar a integração no jogo. Este checkout contém a documentação e a configuração de revisão, sem código executável do mod.
+[Escopo](docs/produto/escopo-da-extensao.md) · [Tecnologias e arquitetura](docs/arquitetura/arquitetura-da-extensao.md) · [Implantação global](docs/arquitetura/diagramas/implantacao.png) · [Plano do MVP](docs/planejamento/plano-de-entregas.md)
+
+## Estado atual
+
+Este repositório contém a documentação e as verificações de revisão. O código executável do mod e os testes no jogo ainda precisam ser incorporados e validados. A combinação de versões e a autorização de reutilização dos recursos seguem em avaliação.
 
 ## MVP
 
-### Efeitos e ambientes de combate
+- **Efeitos de campo** — revisar e refinar cenas existentes, incluindo os exemplos informados de Trick Room e terrenos de grama, elétrico, de água e psíquico. A cobertura depende da validação no jogo.
+- **Catálogo da Pokédex** — abrir por um botão, navegar por regiões e listar os Pokémon por ID. Ao selecionar um Pokémon, expandir sua apresentação e exibir cards que demonstram as animações existentes e verificadas.
+- **Disponibilidade** — investigar a fonte do modpack para indicar quais Pokémon o jogador pode utilizar.
 
-Refinar a apresentação de efeitos que alteram o campo de batalha. Os exemplos informados incluem Trick Room e os terrenos de grama, elétrico, de água e psíquico. A seleção final depende da verificação dos efeitos disponíveis na combinação alvo.
+Criar todas as animações específicas por Pokémon e ataque fica fora do MVP.
 
-### Catálogo da Pokédex
+## Tecnologias
 
-- Adicionar um botão na Pokédex para abrir o catálogo de Pokémon conhecidos.
-- Organizar os Pokémon por região, como Kanto, em linhas ordenadas pelo ID da fonte do catálogo.
-- Ao selecionar um Pokémon, expandir sua apresentação na área da Pokédex e mostrar abaixo os cards de animações.
-- Reaproveitar e demonstrar nos cards as animações existentes no Cobbleverse. Identificar recursos ainda indisponíveis.
-- Investigar a informação de disponibilidade do Pokémon para o jogador na fonte usada pelo modpack.
+| Tecnologia | Papel | Estado |
+| --- | --- | --- |
+| Minecraft Java e Fabric Loader | Ambiente do jogo e carregamento do mod | Alvo definido, versões a confirmar |
+| Cobbleverse e Cobblemon | Modpack e integração com a Pokédex e os combates | Alvo definido, versões a confirmar |
+| Java 21 e Fabric API | Linguagem e integração com o jogo | Base proposta a partir da referência |
+| Mixin e recursos JSON | Pontos de integração e recursos visuais | Uso a avaliar na implementação |
+| Gradle e Fabric Loom | Build e empacotamento do mod | Ferramentas propostas |
 
-A produção de todas as animações específicas de cada ataque de cada Pokémon fica para entregas futuras.
+A referência consultada usa Minecraft 1.21.1 e Cobblemon 1.8.4. A equipe precisa confirmar a combinação alvo e as dependências antes de fixar versões.
 
-## Planejamento
+## Implantação
 
-O período proposto começa em **2 de janeiro de 2027** e termina em **10 de janeiro de 2027**. A data final precisa de confirmação, pois a expressão “domingo que vem” pode indicar outra data. O [plano de entregas](docs/planejamento/plano-de-entregas.md) registra as etapas.
+A visão mostra o cliente e o servidor dedicado opcional. Em jogo local, o servidor integrado executa no computador do jogador. A topologia e a sincronização ainda serão validadas.
+
+![Diagrama global de implantação proposto](docs/arquitetura/diagramas/implantacao.png)
+
+[Abrir o diagrama em tamanho original](docs/arquitetura/diagramas/implantacao.png)
 
 ## Documentação
 
 | Documento | Conteúdo |
 | --- | --- |
-| [Escopo](docs/produto/escopo-da-extensao.md) | MVP e decisões pendentes |
+| [Escopo](docs/produto/escopo-da-extensao.md) | Objetivo, limites e decisões pendentes |
 | [Requisitos e regras](docs/especificacao/requisitos-e-regras.md) | Comportamentos e critérios de verificação |
 | [Casos de uso](docs/especificacao/casos-de-uso.md) | Jornadas do jogador |
-| [Arquitetura](docs/arquitetura/arquitetura-da-extensao.md) | Integração, fontes e decisões |
-| [Diagramas](docs/arquitetura/diagramas/diagramas.md) | Interações e fluxos propostos |
-| [Experiência visual](docs/experiencia/fluxos-de-interface.md) | Navegação e cards na Pokédex |
+| [Arquitetura](docs/arquitetura/arquitetura-da-extensao.md) | Tecnologias, integração e decisões |
+| [Diagramas](docs/arquitetura/diagramas/diagramas.md) | Implantação e visões do MVP |
+| [Experiência visual](docs/experiencia/fluxos-de-interface.md) | Navegação e cards |
 | [Plano de entregas](docs/planejamento/plano-de-entregas.md) | Sequência proposta do MVP |
 
-Os documentos têm versões editáveis em Markdown e versões em PDF.
+Os documentos em `docs` têm versões em Markdown e PDF.
 
-## Desenvolvimento e validação
+## Desenvolvimento
 
 Para validar a documentação, use Node.js 24 ou superior.
 
@@ -50,13 +62,9 @@ Para validar a documentação, use Node.js 24 ou superior.
 node --test scripts/validar-documentacao.mjs
 ```
 
-Os PRs para `main` executam a validação documental quando o fluxo estiver na branch. Os testes do mod serão definidos após examinar o código e o ambiente de jogo.
+Os PRs para `main` executam a validação documental. A compilação e os testes do mod serão definidos quando houver código e ambiente alvo. Pedro organiza as demandas e revisa as mudanças. O envio de branches e a abertura de PRs são feitos por Pedro ou com sua autorização explícita para um PR específico. Consulte [AGENTS.md](AGENTS.md).
 
-Pedro organiza as demandas e revisa as mudanças. O envio de branches e a abertura de PRs são feitos por Pedro ou mediante sua autorização explícita para um PR específico. Consulte [AGENTS.md](AGENTS.md).
-
-A proteção da `main` exige revisão, resolução de conversas e a verificação **Validar documentação**. CODEOWNERS indica Pedro para a revisão técnica quando estiver na branch principal. A conta administradora pode contornar a proteção no GitHub. A regra da equipe proíbe alterações diretas à `main`.
-
-O GitHub permite que outras pessoas abram PRs em repositórios públicos. A abertura de PRs depende de Pedro ou de sua autorização explícita. A proteção controla a integração das mudanças.
+A proteção de `main` exige revisão, resolução de conversas e a verificação **Validar documentação**. CODEOWNERS indica Pedro para a revisão técnica. A conta administradora pode contornar a proteção no GitHub. A equipe proíbe alterações diretas à `main`.
 
 ## Equipe
 

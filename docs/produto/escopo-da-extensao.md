@@ -1,6 +1,6 @@
-# Escopo do Coliseu Monstral
+# Escopo do Arceus Kolossaio
 
-Coliseu Monstral é o nome de trabalho proposto. O repositório mantém o nome BattleMotionLab até a equipe decidir a denominação final.
+Arceus Kolossaio é o nome de trabalho proposto. O repositório mantém o nome BattleMotionLab até a equipe decidir a denominação final.
 
 ## Objetivo
 

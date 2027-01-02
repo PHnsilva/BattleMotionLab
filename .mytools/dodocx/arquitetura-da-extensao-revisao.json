@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": {
-    "path": "../../docs/arquitetura/arquitetura-da-extensao.md",
-    "sha256": "53611c12e19204a2bd26b78a039d029993ef0c3fbe9ed61a56ded249a3721f22"
+    "path": "../docs/arquitetura/arquitetura-da-extensao.md",
+    "sha256": "1afa51bb96c530f29a6c1dbc9cae0bf0b82c330f6693f743ae6e2b617657cbb5"
   },
   "findings": [],
   "limitations": [

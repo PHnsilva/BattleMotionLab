@@ -1,4 +1,4 @@
-# Instruções do Coliseu Monstral
+# Instruções do Arceus Kolossaio
 
 ## Responsabilidades
 
