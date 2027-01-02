@@ -1,4 +1,4 @@
-# <img src="docs/assets/arceus.png" width="30" height="40" align="middle" alt="Arceus"> ArceusLab - Coliseu
+# <img src="docs/assets/arceus.png" width="30" height="40" align="top" alt="Arceus"> ArceusLab - Coliseu
 
 <!-- Imagem de Arceus adaptada de https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/493.png -->
 
