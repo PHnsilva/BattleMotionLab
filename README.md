@@ -1,4 +1,6 @@
-# <img src="https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/493.png" width="56" height="56" alt="Arceus"> ArceusLab - Coliseu
+# <img src="docs/assets/arceus.png" width="30" height="40" align="middle" alt="Arceus"> ArceusLab - Coliseu
+
+<!-- Imagem de Arceus adaptada de https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/493.png -->
 
 **Mod proposto para Minecraft Java com Fabric e Cobbleverse.**
 
